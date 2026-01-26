@@ -1,0 +1,251 @@
+{
+  "id": "ilvermorny",
+  "title": "Ilvermorny House",
+  "description": "Discover where the American school of witchcraft and wizardry would sort you",
+  "icon": "🏔️",
+  "showScoreBreakdown": true,
+  "questions": [
+    {
+      "id": "iv1",
+      "text": "When something dangerous is happening, you tend to:",
+      "answers": [
+        { "text": "Think it through—understand what's going on before you act", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Step into the fight—the only way out is through", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Look for a way out to somewhere new—or a chance to move", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "Focus on who might get hurt—and how to protect them", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv2",
+      "text": "You can only excel at one. Which?",
+      "answers": [
+        { "text": "Solving the puzzle no one else can", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Facing the thing everyone fears", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Setting out on a journey with no map", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "Being the one person someone in pain can rely on", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv3",
+      "text": "How would you most want to be remembered?",
+      "answers": [
+        { "text": "For your mind—for what you understood and discovered", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "For your courage—for never backing down", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "For the roads you travelled—and the changes you made", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "For the people you helped—and the hearts you tended", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv4",
+      "text": "When you don't know the answer, you:",
+      "answers": [
+        { "text": "Read, ask, and puzzle until it makes sense", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Try something—action teaches you more than waiting", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Look for a new angle—maybe the question needs to move", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 2, "pukwudgie": 0 } },
+        { "text": "Ask who else is affected—and what they need", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv5",
+      "text": "What would you most regret never having done?",
+      "answers": [
+        { "text": "Learning the truth about something that mattered", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Standing and fighting when it counted", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Going somewhere new—leaving home and finding out who I could be", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "Being there for someone when they had no one else", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv6",
+      "text": "In a group, you're most likely to:",
+      "answers": [
+        { "text": "Figure out the strategy—what's the best approach?", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Take the lead when things get hard—someone has to step up", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Push to try something no one's tried before", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "Make sure everyone's okay—and that no one's left behind", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv7",
+      "text": "When you're under long-running stress, you:",
+      "answers": [
+        { "text": "Withdraw to think—I need to see the pattern clearly", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Dig in and endure—I can outlast it", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Look for a way to change the situation—or leave it", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "Lean on the people I care about—and make sure they can lean on me", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv8",
+      "text": "Someone you care about is hurt—emotionally or physically. Your first instinct is to:",
+      "answers": [
+        { "text": "Understand what happened—so we can prevent it or fix it properly", "points": { "horned_serpent": 2, "wampus": 0, "thunderbird": 0, "pukwudgie": 1 } },
+        { "text": "Remove the threat—so it can't happen again", "points": { "horned_serpent": 0, "wampus": 2, "thunderbird": 0, "pukwudgie": 1 } },
+        { "text": "Help them get to a place where they can heal or start again", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 1, "pukwudgie": 2 } },
+        { "text": "Be with them—sit with them, listen, and tend to what they need", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv9",
+      "text": "Which would you rather be known for?",
+      "answers": [
+        { "text": "Being the one who understood what others missed", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Being the one who didn't run when everyone else did", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Being the one who was never afraid to go", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "Being the one who was there when it mattered", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv10",
+      "text": "You're offered a choice: train for years in one skill, or set out tomorrow with no plan. Which calls to you more?",
+      "answers": [
+        { "text": "Train for years—mastery is worth the wait", "points": { "horned_serpent": 3, "wampus": 1, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Train—so when the moment comes, I'm ready to fight", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Set out tomorrow—I learn by going", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "It depends who's coming with me—or who needs me here", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv11",
+      "text": "When you face a physical challenge—something that demands effort or pain—you:",
+      "answers": [
+        { "text": "Work out the smartest way to get through it", "points": { "horned_serpent": 2, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Push through—the only way out is through", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Ask whether the destination is worth it—or if I'd rather go elsewhere", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 2, "pukwudgie": 0 } },
+        { "text": "Think about who else is depending on me to make it", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 2 } }
+      ]
+    },
+    {
+      "id": "iv12",
+      "text": "What do you value most in yourself?",
+      "answers": [
+        { "text": "My mind—my ability to understand and solve", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "My courage—my willingness to stand and fight", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "My restlessness—my need to move and become", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "My heart—my loyalty and my willingness to care", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv13",
+      "text": "At Ilvermorny, the statues choose: the Serpent's gem glows, the Thunderbird's wings beat, the Wampus roars, the Pukwudgie raises its arrow. Which reaction feels most like being seen?",
+      "answers": [
+        { "text": "The gem glowing—being chosen for what I can understand", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "The roar—being chosen for what I'm willing to face", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "The wings beating—being chosen for where I'm meant to go", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "The arrow raised—being chosen for who I'll stand with", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv14",
+      "text": "When a friend is making a decision that could hurt them, you:",
+      "answers": [
+        { "text": "Lay out the logic—help them see what they might be missing", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Stand by them whatever they choose—but tell them you'll fight with them", "points": { "horned_serpent": 0, "wampus": 1, "thunderbird": 0, "pukwudgie": 2 } },
+        { "text": "Suggest they consider a different path—one they haven't tried", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 2, "pukwudgie": 0 } },
+        { "text": "Stay close—so they know they're not alone", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv15",
+      "text": "What are you most proud of?",
+      "answers": [
+        { "text": "Something I figured out—a problem I solved or a truth I found", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "A time I didn't back down—when I stood my ground", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "A journey I took—a risk that changed me", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "Someone I helped—or a bond I kept", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv16",
+      "text": "The Ilvermorny houses represent the mind, the body, the soul, and the heart. Which do you lead with?",
+      "answers": [
+        { "text": "The mind—I think before I act, and I never stop wanting to understand", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "The body—I'm willing to endure and to fight when I have to", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "The soul—I'm driven by the need to go, to change, to become", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "The heart—I lead with care and with loyalty", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv17",
+      "text": "When do you feel strongest?",
+      "answers": [
+        { "text": "When I've understood the problem and finally know what to do", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "When I'm standing with others in the thick of it—no one's backing down", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "When I'm on the move—going somewhere new, with the wind at my back", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "When someone I care about is counting on me", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv18",
+      "text": "What would you least like to lose?",
+      "answers": [
+        { "text": "The chance to keep learning—to understand the world and myself", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "My ability to act—to protect others and face what comes", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "The freedom to keep moving—to change and become someone new", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "The bonds that make life meaningful—the people I love", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv19",
+      "text": "When harm has been done, would you rather eliminate the source of the danger, understand why it happened so it never does again, find a way to help people start again somewhere new, or tend to the wounded and make sure no one is left suffering?",
+      "answers": [
+        { "text": "Understand why it happened—so we can prevent it properly next time", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Eliminate the source—so it can't hurt anyone again", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Help people get to a place where they can start again", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 2, "pukwudgie": 1 } },
+        { "text": "Tend to the wounded—no one should be left suffering alone", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv20",
+      "text": "You could discover one thing in the world. Which would mean the most?",
+      "answers": [
+        { "text": "The answer to a question that's always haunted you", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "A creature or force that would stand with you in any fight", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "A place no one else has found—a world hidden from the rest", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "A way to heal any wound or illness", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv21",
+      "text": "What would you give up to get what you want most?",
+      "answers": [
+        { "text": "Only what it's worth—I'd weigh the cost carefully", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "My comfort and safety—I'll endure whatever it takes", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "Whatever it takes—even things I thought I couldn't let go of", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "Not the people I love—I wouldn't want it if it meant hurting them", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    },
+    {
+      "id": "iv22",
+      "text": "You can save a single helpless person in front of you, or the only known cure that could save a thousand lives elsewhere. You cannot do both. Which do you choose?",
+      "answers": [
+        { "text": "The cure—a thousand lives is a responsibility I can't refuse", "points": { "horned_serpent": 3, "wampus": 0, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "I'd find a way to save both, or die trying", "points": { "horned_serpent": 0, "wampus": 3, "thunderbird": 0, "pukwudgie": 0 } },
+        { "text": "I'd follow my gut in the moment—I can't choose by numbers alone", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 3, "pukwudgie": 0 } },
+        { "text": "The person in front of me—I couldn't walk away from one in need", "points": { "horned_serpent": 0, "wampus": 0, "thunderbird": 0, "pukwudgie": 3 } }
+      ]
+    }
+  ],
+  "results": {
+    "horned_serpent": {
+      "name": "Horned Serpent",
+      "description": "The Horned Serpent represents the mind and favours scholars. At Ilvermorny's sorting, its statue reacts when the serpent's forehead gem glows. You are drawn to understanding: you think before you act, you puzzle until things make sense, and you value the clarity that comes from learning. Like the Serpent that chooses you, you believe that the mind—curiosity, strategy, and the pursuit of truth—is one of the greatest strengths a witch or wizard can have.",
+      "color": "#4a6fa5"
+    },
+    "wampus": {
+      "name": "Wampus",
+      "description": "The Wampus represents the body and favours warriors. When the Wampus statue chooses a student, it roars. You are drawn to courage in action: you face what others fear, you endure when the path is hard, and you believe that sometimes the only way out is through. Like the Wampus that chooses you, you lead with your willingness to stand and fight—for yourself, for others, and for what matters.",
+      "color": "#8B2942"
+    },
+    "thunderbird": {
+      "name": "Thunderbird",
+      "description": "The Thunderbird represents the soul and favours adventurers. When the Thunderbird statue chooses a student, its wings beat. You are drawn to journey and transformation: you need to move, to see what's beyond the horizon, and to become someone you couldn't have been if you'd stayed put. Like the Thunderbird that chooses you, your soul yearns for the road, the storm, and the freedom to go.",
+      "color": "#8a7a5a"
+    },
+    "pukwudgie": {
+      "name": "Pukwudgie",
+      "description": "The Pukwudgie represents the heart and favours healers. When the Pukwudgie statue chooses a student, it raises its arrow. You are drawn to care and loyalty: you tend to the people who are hurt, you stand by those who need you, and you believe that being there when it matters is its own kind of magic. Like the Pukwudgie that chooses you, you lead with your heart—fiercely independent when you need to be, but always willing to fight for those you care about.",
+      "color": "#3d8b5a"
+    }
+  }
+}
