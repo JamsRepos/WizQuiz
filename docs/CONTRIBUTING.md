@@ -54,10 +54,14 @@ Each question has:
 
 - Fork the repo, make your changes, and open a PR. We’ll review and merge.
 
+## Optional: score breakdown on results
+
+You can show a "score breakdown" on the results page (percent of points per result, e.g. 40% Gryffindor, 30% Slytherin). Add **`showScoreBreakdown`: true** to your quiz JSON. If omitted or false, the breakdown is not shown.
+
 ## Adding a new quiz
 
 1. Copy `docs/quiz-template.json` to `src/data/quizzes/your-quiz-id.json`.
-2. Fill in `id`, `title`, `description`, `icon`, `questions`, and `results`.
+2. Fill in `id`, `title`, `description`, `icon`, `questions`, and `results`. Optionally set `showScoreBreakdown` to `true` (see above).
 3. Register the quiz in `src/data/quizzes/index.ts`:
 
    ```ts

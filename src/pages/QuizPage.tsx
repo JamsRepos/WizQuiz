@@ -6,7 +6,11 @@ import { PageContainer } from '../components/layout/PageContainer';
 import { QuizContainer } from '../components/quiz/QuizContainer';
 import { ResultDisplay } from '../components/quiz/ResultDisplay';
 import { QUIZ_REGISTRY } from '../data/quizzes';
-import { selectQuestions } from '../data/quizEngine';
+import {
+  calculateScores,
+  selectQuestions,
+  shouldShowScoreBreakdown,
+} from '../data/quizEngine';
 import type { Quiz, QuizLevel } from '../data/types';
 
 function decodeAnswersParam(param: string | null): number[] | undefined {
@@ -27,6 +31,23 @@ export function QuizPage() {
     levelParam === 'short' || levelParam === 'full' ? levelParam : null;
 
   const decodedAnswers = useMemo(() => decodeAnswersParam(answersParam), [answersParam]);
+
+  // Compute score breakdown whenever we have answers (own result or shared link with answers).
+  // Show breakdown if the quiz opts in and criteria are met; breakdown=1 only affects share URLs.
+  const sharedViewBreakdown = useMemo(() => {
+    if (!quiz || !level || !decodedAnswers || decodedAnswers.length === 0)
+      return { scores: null as Record<string, number> | null, showBreakdown: false };
+    const questions = selectQuestions(quiz.questions, level);
+    const indices = decodedAnswers.slice(0, questions.length);
+    if (indices.length === 0) return { scores: null, showBreakdown: false };
+    const initialAnswers = indices.map((answerIndex, i) => ({
+      questionId: questions[i].id,
+      answerIndex,
+    }));
+    const scores = calculateScores(questions, initialAnswers, quiz);
+    const showBreakdown = shouldShowScoreBreakdown(quiz);
+    return { scores, showBreakdown };
+  }, [quiz, level, decodedAnswers]);
 
   const initialProgress = useMemo(() => {
     if (!quiz || !level || resultParam || !decodedAnswers?.length) return null;
@@ -72,6 +93,17 @@ export function QuizPage() {
     resultParam &&
     Object.prototype.hasOwnProperty.call(quiz.results, resultParam);
 
+  const [showShareOnResult, setShowShareOnResult] = useState(false);
+  useEffect(() => {
+    if (
+      showStandaloneResult &&
+      sessionStorage.getItem('wizquiz-just-completed') === '1'
+    ) {
+      sessionStorage.removeItem('wizquiz-just-completed');
+      setShowShareOnResult(true);
+    }
+  }, [showStandaloneResult]);
+
   return (
     <PageContainer>
       <Header />
@@ -80,12 +112,12 @@ export function QuizPage() {
           <ResultDisplay
             result={quiz.results[resultParam]}
             quizTitle={quiz.title}
-            showShare
+            showShare={showShareOnResult}
             shareParams={{
               quizId: quizId!,
               level: level ?? 'short',
               resultKey: resultParam,
-              answerIndices: decodedAnswers,
+              answerIndices: decodedAnswers ?? undefined,
             }}
             sharedAnswersView={
               decodedAnswers && decodedAnswers.length > 0
@@ -96,6 +128,9 @@ export function QuizPage() {
                   })()
                 : undefined
             }
+            scores={sharedViewBreakdown.showBreakdown ? sharedViewBreakdown.scores : null}
+            allResults={sharedViewBreakdown.showBreakdown ? quiz.results : undefined}
+            showBreakdown={sharedViewBreakdown.showBreakdown}
           />
         ) : (
           <QuizContainer

@@ -25,6 +25,7 @@ export interface Quiz {
   icon: string;
   questions: Question[];
   results: Record<string, QuizResult>;
+  showScoreBreakdown?: boolean;
 }
 
 export interface UserAnswer {

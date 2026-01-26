@@ -3,6 +3,7 @@
   "title": "Your Quiz Title",
   "description": "Short description of the quiz.",
   "icon": "✨",
+  "showScoreBreakdown": false,
   "questions": [
     {
       "id": "q1",

@@ -3,6 +3,7 @@
   "title": "Sorting Hat Quiz",
   "description": "Discover which Hogwarts house you belong to",
   "icon": "🎩",
+  "showScoreBreakdown": true,
   "questions": [
     {
       "id": "q1",

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useQuiz } from '../../hooks/useQuiz';
 import type { Quiz, QuizLevel, UserAnswer } from '../../data/types';
+import { shouldShowScoreBreakdown } from '../../data/quizEngine';
 import { LevelSelector } from './LevelSelector';
 import { QuestionCard } from './QuestionCard';
 import { ResultDisplay } from './ResultDisplay';
@@ -40,6 +41,7 @@ export function QuizContainer({
     isComplete,
     resultKey,
     answers,
+    scores,
     selectAnswer,
   } = useQuiz(quiz, level ?? 'short', {
     initialCurrentIndex: initialProgress?.currentIndex,
@@ -50,8 +52,16 @@ export function QuizContainer({
   onProgressChangeRef.current = onProgressChange;
 
   useEffect(() => {
-    if (isComplete && resultKey) onResult?.(resultKey);
-  }, [isComplete, resultKey, onResult]);
+    if (!isComplete || !quiz) return;
+    const key =
+      resultKey && quiz.results[resultKey]
+        ? resultKey
+        : Object.keys(quiz.results)[0];
+    if (key && quiz.results[key]) {
+      sessionStorage.setItem('wizquiz-just-completed', '1');
+      onResult?.(key);
+    }
+  }, [isComplete, resultKey, onResult, quiz]);
 
   const answersStr = questions
     .slice(0, answers.length)
@@ -60,7 +70,7 @@ export function QuizContainer({
   useEffect(() => {
     if (!level || answers.length === 0 || !answersStr) return;
     onProgressChangeRef.current?.({ level, answers: answersStr });
-  }, [level, answersStr]);
+  }, [level, answersStr, answers.length]);
 
   if (!quiz) {
     return (
@@ -74,22 +84,30 @@ export function QuizContainer({
     return <LevelSelector quizTitle={quiz.title} totalQuestions={quiz.questions.length} onSelect={onLevelSelect} />;
   }
 
-  if (isComplete && resultKey && quiz.results[resultKey]) {
+  const effectiveResultKey =
+    resultKey && quiz.results[resultKey]
+      ? resultKey
+      : Object.keys(quiz.results)[0];
+  if (isComplete && effectiveResultKey && quiz.results[effectiveResultKey]) {
     const answerIndices = questions.map(
       (q) => answers.find((a) => a.questionId === q.id)?.answerIndex ?? 0
     );
+    const showBreakdown = shouldShowScoreBreakdown(quiz);
     return (
       <ResultDisplay
-        result={quiz.results[resultKey]}
+        result={quiz.results[effectiveResultKey]}
         quizTitle={quiz.title}
         showShare
         shareParams={{
           quizId: quiz.id,
           level,
-          resultKey,
+          resultKey: effectiveResultKey,
           answerIndices,
         }}
         sharedAnswersView={{ questions, answerIndices }}
+        scores={scores ?? null}
+        allResults={quiz.results}
+        showBreakdown={showBreakdown}
       />
     );
   }
