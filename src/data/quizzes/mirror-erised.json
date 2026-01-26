@@ -1,0 +1,209 @@
+{
+  "id": "mirror-erised",
+  "title": "Mirror of Erised",
+  "description": "Discover what your heart's deepest desire would show in the Mirror",
+  "icon": "🪞",
+  "showScoreBreakdown": true,
+  "questions": [
+    {
+      "id": "me1",
+      "text": "If you looked into the Mirror of Erised, what would you see at the centre of the image?",
+      "answers": [
+        { "text": "Myself surrounded by the people I love—alive, close, and happy", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 1, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Myself admired, remembered, or feared—having left a lasting mark", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Myself truly seen and accepted—no mask, no performance", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The answer to the question that has always eluded me", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 3, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A world at peace—or myself finally safe and at rest", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 3, "righting_wrongs": 0 } },
+        { "text": "A wrong made right—someone saved, or justice done", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me2",
+      "text": "What would you want one more of?",
+      "answers": [
+        { "text": "Time with someone I've lost or am losing", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "One more chance to prove myself—to be remembered", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "One moment of being truly seen and chosen", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "One more chance to fix something I got wrong", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me3",
+      "text": "After you have died, what would you most like people to do when they hear your name?",
+      "answers": [
+        { "text": "Smile because they knew they were loved", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 1, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Remember what I achieved—or what I stood for", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Feel that I understood them—that they belonged with me", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Think that I made things fairer or safer for someone", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me4",
+      "text": "What are you most afraid of never having?",
+      "answers": [
+        { "text": "A love that lasts—or a family that feels like home", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A legacy—something that outlives me", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Being truly known—and still accepted", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The truth—about the world or about myself", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 3, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Real safety—no more danger, no more worry", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 3, "righting_wrongs": 0 } },
+        { "text": "The chance to right a wrong I've left undone", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me5",
+      "text": "You can only ever achieve one. Which?",
+      "answers": [
+        { "text": "Being loved by the people who matter most", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 1, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Being remembered by the world", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Finally understanding the thing that has always eluded you", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 3, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Making sure a past wrong is put right", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me6",
+      "text": "What would you most like to undo?",
+      "answers": [
+        { "text": "A rift with someone I love—or a goodbye left unsaid", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A moment when I backed down instead of standing my ground", "points": { "love_family": 0, "power_legacy": 2, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 1 } },
+        { "text": "A time I hid who I was—and lost the chance to be seen", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A wrong I did—or a wrong I didn't stop", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me7",
+      "text": "What would have to be true for you to feel your life was well spent?",
+      "answers": [
+        { "text": "The people I love knew it—and felt it", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "I left a mark that outlasts me", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "I was part of something—I belonged somewhere", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "I understood what I needed to understand", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 3, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "I kept the people I care about safe", "points": { "love_family": 1, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 3, "righting_wrongs": 0 } },
+        { "text": "I put right at least one thing that was wrong", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me8",
+      "text": "The version of you that you wish people saw is:",
+      "answers": [
+        { "text": "The one who loves and is loved—without reserve", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The one who mattered—who couldn't be ignored", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The real one—no performance, just accepted", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The one who finally knew the truth", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 3, "peace_safety": 0, "righting_wrongs": 0 } }
+      ]
+    },
+    {
+      "id": "me9",
+      "text": "What would you give up for one wish to be granted?",
+      "answers": [
+        { "text": "Anything—if it meant one more moment with someone gone", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A lot—if it meant I'd be remembered", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A lot—if it meant I could finally be myself and be accepted", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A lot—if it meant I could fix one irreparable wrong", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me10",
+      "text": "When you imagine one perfect day, what's at the centre of it?",
+      "answers": [
+        { "text": "The people I love—all of them close and okay", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A moment of triumph—being seen and recognised", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Being part of something—no longer on the outside", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Quiet—no danger, no pressure, just rest", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 3, "righting_wrongs": 0 } }
+      ]
+    },
+    {
+      "id": "me11",
+      "text": "What do you look for most in other people?",
+      "answers": [
+        { "text": "That they'll stay—that they won't leave", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "That they see what I'm capable of", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "That they'll accept me as I am", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "That they're fair—that they care about what's right", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me12",
+      "text": "Dumbledore said the Mirror shows neither knowledge nor truth. What do you think it would show you?",
+      "answers": [
+        { "text": "Who I've lost—and who I'm afraid to lose", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "What I could become if I weren't afraid to want more", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Myself as I really am—and still chosen", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The answer to the question I've never stopped asking", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 3, "peace_safety": 0, "righting_wrongs": 0 } }
+      ]
+    },
+    {
+      "id": "me13",
+      "text": "What would you most hate people to be left thinking about you?",
+      "answers": [
+        { "text": "That I didn't love them enough—or show it", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "That I didn't matter—that I was forgettable", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "That they never knew the real me", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "That I could have put something right and didn't", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me14",
+      "text": "When you're alone with your thoughts, what returns most often?",
+      "answers": [
+        { "text": "Someone I miss—or someone I'm afraid to lose", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Whether I'll leave a mark—whether I'll be remembered", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Whether I'll ever be truly seen and accepted", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A question I still can't answer", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 3, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Whether the people I love are safe", "points": { "love_family": 1, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 3, "righting_wrongs": 0 } },
+        { "text": "Something I did wrong—or failed to put right", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me15",
+      "text": "If the Mirror showed you one thing and you could never look away, what would you want it to be?",
+      "answers": [
+        { "text": "The faces of the people I love—together, and okay", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "Myself as I've always wanted to be seen", "points": { "love_family": 0, "power_legacy": 2, "acceptance_belonging": 2, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "A world without the danger or pain I fear", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 3, "righting_wrongs": 0 } },
+        { "text": "A wrong I've put right—someone saved, or justice done", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 3 } }
+      ]
+    },
+    {
+      "id": "me16",
+      "text": "The Mirror is said to have driven people to starve, lost in what they saw. What desire do you understand too well?",
+      "answers": [
+        { "text": "The desire to have someone back—even for a moment", "points": { "love_family": 3, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The desire to be remembered—to have mattered", "points": { "love_family": 0, "power_legacy": 3, "acceptance_belonging": 0, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The desire to be truly known—and still wanted", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 3, "knowledge_truth": 0, "peace_safety": 0, "righting_wrongs": 0 } },
+        { "text": "The desire to know the truth—whatever the cost", "points": { "love_family": 0, "power_legacy": 0, "acceptance_belonging": 0, "knowledge_truth": 3, "peace_safety": 0, "righting_wrongs": 0 } }
+      ]
+    }
+  ],
+  "results": {
+    "love_family": {
+      "name": "Love and family",
+      "description": "The Mirror of Erised shows the viewer their heart's deepest desire. For you, that desire is rooted in love and family—to be with the people you love, to have them close, to be chosen and to choose them in return. Like Harry seeing his parents in the Mirror, your heart's desire may be for reunion, for a bond that lasts, or for a home that never goes away. Dumbledore warned that some desires can never be fulfilled; but to want them is part of being human.",
+      "color": "#b85450"
+    },
+    "power_legacy": {
+      "name": "Power and legacy",
+      "description": "The Mirror shows not your face but your heart's desire. For you, that desire is tied to power and legacy—to be admired, remembered, or to have left a mark that outlasts you. Like Ron seeing himself as Head Boy, holding the Quidditch Cup, your heart longs for recognition and for proof that you mattered. The Mirror does not grant wishes; it only shows them. What you do with that reflection is yours to choose.",
+      "color": "#c9a227"
+    },
+    "acceptance_belonging": {
+      "name": "Acceptance and belonging",
+      "description": "The Mirror of Erised reveals the deepest desire of the heart. For you, that desire is acceptance and belonging—to be truly seen, to be yourself without a mask, and to know that you fit somewhere. You want to be part of something, to no longer be on the outside. The Mirror is bewitching and tantalising; it does not necessarily bring happiness. But to see yourself accepted in the glass is to name what you're reaching for.",
+      "color": "#5b7ba8"
+    },
+    "knowledge_truth": {
+      "name": "Knowledge and truth",
+      "description": "The inscription on the Mirror reads backwards: I show not your face but your heart's desire. For you, that desire is knowledge and truth—to understand the world or yourself, to have the answer to the question that has always eluded you. The Mirror shows neither knowledge nor truth; it only shows what we want. Your heart's desire is for clarity, for the thing that would finally make sense.",
+      "color": "#2e5090"
+    },
+    "peace_safety": {
+      "name": "Peace and safety",
+      "description": "The Mirror of Erised shows the viewer their heart's deepest desire. For you, that desire is peace and safety—a world without the danger or worry you carry, or a rest you've never quite allowed yourself. You want the people you love to be safe, and yourself to be free from the weight of what might go wrong. The Mirror cannot make it so; it can only show you what you long for.",
+      "color": "#3d8b5a"
+    },
+    "righting_wrongs": {
+      "name": "Righting wrongs",
+      "description": "The Mirror shows the heart's deepest desire. For you, that desire is to right a wrong—to see justice done, someone saved, or a past mistake undone. You carry the weight of what could have been put right, and the Mirror would show you a world in which it was. Dumbledore said that the Mirror does not necessarily bring happiness; some desires are for the past, and the past cannot be changed. But to want to put things right is its own kind of truth.",
+      "color": "#c4772f"
+    }
+  }
+}
