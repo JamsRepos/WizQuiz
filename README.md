@@ -43,7 +43,3 @@ The site will be available at `https://<username>.github.io/WizQuiz/`.
 ## Adding questions
 
 See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) for how to edit questions and add new quizzes.
-
-## License
-
-MIT.
