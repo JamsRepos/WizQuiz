@@ -1,6 +1,6 @@
 # WizQuiz
 
-A modern Harry Potter quiz site. Take personality quizzes to discover your Hogwarts house, your Patronus, your wand and more.
+A modern wizarding world quiz site. Take personality quizzes to discover your house, your Patronus, your wand and more.
 
 Each quiz offers a **Quick** path (first half of the questions) or a **Full** path (all questions). Results can be shared via a link; some quizzes show an optional score breakdown.
 
