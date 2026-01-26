@@ -1,7 +1,5 @@
 import type { Question, Quiz, QuizLevel, UserAnswer } from './types';
 
-const SHORT_QUESTION_COUNT = 10;
-
 export function shuffledIndices(len: number): number[] {
   const indices = Array.from({ length: len }, (_, i) => i);
   for (let i = indices.length - 1; i > 0; i--) {
@@ -11,9 +9,11 @@ export function shuffledIndices(len: number): number[] {
   return indices;
 }
 
+/** Short mode = first half of the pool; full = all questions. */
 export function selectQuestions(questions: Question[], level: QuizLevel): Question[] {
   if (level === 'full') return [...questions];
-  return questions.slice(0, Math.min(SHORT_QUESTION_COUNT, questions.length));
+  const n = Math.max(1, Math.ceil(questions.length / 2));
+  return questions.slice(0, n);
 }
 
 export function calculateScores(
