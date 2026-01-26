@@ -43,6 +43,7 @@ export function QuizContainer({
     answers,
     scores,
     selectAnswer,
+    recoverToLastQuestion,
   } = useQuiz(quiz, level ?? 'short', {
     initialCurrentIndex: initialProgress?.currentIndex,
     initialAnswers: initialProgress?.initialAnswers,
@@ -113,12 +114,20 @@ export function QuizContainer({
   }
 
   if (!currentQuestion) {
+    const stuck = questions.length > 0 && answers.length < questions.length;
     return (
       <div className="text-center text-parchment-dim">
-        <p>No questions available.</p>
-        <Button variant="ghost" className="mt-4" onClick={() => navigate('/')}>
-          Back to home
-        </Button>
+        <p>{stuck ? 'Something went wrong—you can resume the quiz.' : 'No questions available.'}</p>
+        <div className="mt-4 flex flex-col sm:flex-row gap-3 justify-center">
+          {stuck && (
+            <Button variant="primary" onClick={recoverToLastQuestion}>
+              Resume quiz
+            </Button>
+          )}
+          <Button variant="ghost" onClick={() => navigate('/')}>
+            Back to home
+          </Button>
+        </div>
       </div>
     );
   }

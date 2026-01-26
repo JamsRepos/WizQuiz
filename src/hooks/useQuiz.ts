@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useMemo, useRef, useState } from 'react';
 import type { Quiz, QuizLevel, UserAnswer } from '../data/types';
 import { calculateScores, getWinningResultKey, selectQuestions, shuffledIndices } from '../data/quizEngine';
 
@@ -33,9 +33,13 @@ export function useQuiz(quiz: Quiz | null, level: QuizLevel, options?: UseQuizOp
   const currentQuestion = questions[currentIndex] ?? null;
   const currentDisplayOrder = displayOrders[currentIndex] ?? null;
 
+  const answersRef = useRef(answers);
+  answersRef.current = answers;
+
   const selectAnswer = useCallback(
     (answerIndex: number) => {
       if (!currentQuestion) return;
+      if (answersRef.current.some((a) => a.questionId === currentQuestion.id)) return;
       setAnswers((prev) => {
         const rest = prev.filter((a) => a.questionId !== currentQuestion.id);
         return [...rest, { questionId: currentQuestion.id, answerIndex }];
@@ -54,6 +58,10 @@ export function useQuiz(quiz: Quiz | null, level: QuizLevel, options?: UseQuizOp
     setAnswers([]);
   }, []);
 
+  const recoverToLastQuestion = useCallback(() => {
+    setCurrentIndex(Math.max(0, questions.length - 1));
+  }, [questions.length]);
+
   const selectedAnswerIndex =
     currentQuestion != null
       ? answers.find((a) => a.questionId === currentQuestion.id)?.answerIndex ?? null
@@ -71,5 +79,6 @@ export function useQuiz(quiz: Quiz | null, level: QuizLevel, options?: UseQuizOp
     scores,
     selectAnswer,
     reset,
+    recoverToLastQuestion,
   };
 }
