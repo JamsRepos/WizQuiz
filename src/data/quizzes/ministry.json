@@ -210,12 +210,12 @@
     "law_enforcement": {
       "name": "Department of Magical Law Enforcement",
       "description": "You belong where justice and order meet. The Department of Magical Law Enforcement keeps the wizarding world safe through courage, evidence, and an unwavering commitment to what’s right. From the Auror Office to the Improper Use of Magic Office, you’re the kind of person who stands up when it matters and holds the line.",
-      "color": "#8B2942"
+      "color": "#b03d52"
     },
     "transportation": {
       "name": "Department of Magical Transportation",
       "description": "You thrive on movement and connection. Portkeys, Floo networks, Apparition tests, and enchanted vehicles are the lifeblood of the wizarding world—and you’re the kind of person who makes sure everyone and everything gets where they need to go. Practical, systematic, and indispensable.",
-      "color": "#4a6fa5"
+      "color": "#5c85c0"
     },
     "accidents": {
       "name": "Department of Magical Accidents and Catastrophes",
@@ -230,17 +230,17 @@
     "creatures": {
       "name": "Department for the Regulation and Control of Magical Creatures",
       "description": "You care deeply about the beings and beasts that share the wizarding world. From the Beast Division to the Being Division, this department ensures that magical creatures are understood, protected, and treated with respect. You’re the voice for those who can’t always speak for themselves.",
-      "color": "#3d8b5a"
+      "color": "#52a870"
     },
     "international": {
       "name": "Department of International Magical Co-operation",
       "description": "You see the big picture and the bridges between nations. The Department of International Magical Co-operation handles relations with other magical governments, treaties, and the delicate work of keeping the global wizarding community aligned. You’re a diplomat, a listener, and a builder of peace.",
-      "color": "#2e5090"
+      "color": "#5b8ac9"
     },
     "mysteries": {
       "name": "Department of Mysteries",
       "description": "You’re drawn to what can’t be fully explained. The Department of Mysteries holds the wizarding world’s most classified research—prophecies, the nature of time, love, and death. You’re comfortable with uncertainty and with asking questions that may never have a final answer.",
-      "color": "#4b3d7a"
+      "color": "#6d5d9e"
     }
   }
 }

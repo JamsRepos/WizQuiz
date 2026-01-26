@@ -178,7 +178,7 @@
     "love_family": {
       "name": "Love and family",
       "description": "The Mirror of Erised shows the viewer their heart's deepest desire. For you, that desire is rooted in love and family—to be with the people you love, to have them close, to be chosen and to choose them in return. Like Harry seeing his parents in the Mirror, your heart's desire may be for reunion, for a bond that lasts, or for a home that never goes away. Dumbledore warned that some desires can never be fulfilled; but to want them is part of being human.",
-      "color": "#b85450"
+      "color": "#d06560"
     },
     "power_legacy": {
       "name": "Power and legacy",
@@ -188,17 +188,17 @@
     "acceptance_belonging": {
       "name": "Acceptance and belonging",
       "description": "The Mirror of Erised reveals the deepest desire of the heart. For you, that desire is acceptance and belonging—to be truly seen, to be yourself without a mask, and to know that you fit somewhere. You want to be part of something, to no longer be on the outside. The Mirror is bewitching and tantalising; it does not necessarily bring happiness. But to see yourself accepted in the glass is to name what you're reaching for.",
-      "color": "#5b7ba8"
+      "color": "#6b8bb8"
     },
     "knowledge_truth": {
       "name": "Knowledge and truth",
       "description": "The inscription on the Mirror reads backwards: I show not your face but your heart's desire. For you, that desire is knowledge and truth—to understand the world or yourself, to have the answer to the question that has always eluded you. The Mirror shows neither knowledge nor truth; it only shows what we want. Your heart's desire is for clarity, for the thing that would finally make sense.",
-      "color": "#2e5090"
+      "color": "#5b8ac9"
     },
     "peace_safety": {
       "name": "Peace and safety",
       "description": "The Mirror of Erised shows the viewer their heart's deepest desire. For you, that desire is peace and safety—a world without the danger or worry you carry, or a rest you've never quite allowed yourself. You want the people you love to be safe, and yourself to be free from the weight of what might go wrong. The Mirror cannot make it so; it can only show you what you long for.",
-      "color": "#3d8b5a"
+      "color": "#52a870"
     },
     "righting_wrongs": {
       "name": "Righting wrongs",

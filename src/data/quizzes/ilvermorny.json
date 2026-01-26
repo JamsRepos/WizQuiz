@@ -230,22 +230,22 @@
     "horned_serpent": {
       "name": "Horned Serpent",
       "description": "The Horned Serpent represents the mind and favours scholars. At Ilvermorny's sorting, its statue reacts when the serpent's forehead gem glows. You are drawn to understanding: you think before you act, you puzzle until things make sense, and you value the clarity that comes from learning. Like the Serpent that chooses you, you believe that the mind—curiosity, strategy, and the pursuit of truth—is one of the greatest strengths a witch or wizard can have.",
-      "color": "#4a6fa5"
+      "color": "#5c85c0"
     },
     "wampus": {
       "name": "Wampus",
       "description": "The Wampus represents the body and favours warriors. When the Wampus statue chooses a student, it roars. You are drawn to courage in action: you face what others fear, you endure when the path is hard, and you believe that sometimes the only way out is through. Like the Wampus that chooses you, you lead with your willingness to stand and fight—for yourself, for others, and for what matters.",
-      "color": "#8B2942"
+      "color": "#b03d52"
     },
     "thunderbird": {
       "name": "Thunderbird",
       "description": "The Thunderbird represents the soul and favours adventurers. When the Thunderbird statue chooses a student, its wings beat. You are drawn to journey and transformation: you need to move, to see what's beyond the horizon, and to become someone you couldn't have been if you'd stayed put. Like the Thunderbird that chooses you, your soul yearns for the road, the storm, and the freedom to go.",
-      "color": "#8a7a5a"
+      "color": "#b09a6a"
     },
     "pukwudgie": {
       "name": "Pukwudgie",
       "description": "The Pukwudgie represents the heart and favours healers. When the Pukwudgie statue chooses a student, it raises its arrow. You are drawn to care and loyalty: you tend to the people who are hurt, you stand by those who need you, and you believe that being there when it matters is its own kind of magic. Like the Pukwudgie that chooses you, you lead with your heart—fiercely independent when you need to be, but always willing to fight for those you care about.",
-      "color": "#3d8b5a"
+      "color": "#52a870"
     }
   }
 }

@@ -130,17 +130,17 @@
     "elder_wand": {
       "name": "The Elder Wand",
       "description": "You are drawn to the first brother’s choice: a wand more powerful than any in existence, that must always win duels for its owner. Like those who seek the Elder Wand, you are drawn to mastery, to the respect that comes from being undefeatable when it matters—and you understand that such power has a cost. The tale warns that the wand’s keepers have rarely met peaceful ends; you are the kind of person who is willing to face that danger for the chance to never have to back down.",
-      "color": "#4a4a4a"
+      "color": "#a8a8a8"
     },
     "resurrection_stone": {
       "name": "The Resurrection Stone",
       "description": "You are drawn to the second brother’s choice: a stone that could recall the dead. In the story, the woman he brought back was a pale shadow of herself—the dead do not belong in the living world—and in the end he chose to join her. Your heart’s desire leans toward love and loss: one more moment, one more conversation, one more chance to be with someone who’s gone. You understand that some things cannot be restored, but the urge to bridge that gap is part of who you are.",
-      "color": "#7a8a9a"
+      "color": "#9caab8"
     },
     "cloak": {
       "name": "The Invisibility Cloak",
       "description": "You are drawn to the third brother’s choice: a cloak that would hide him from Death until he was ready to go. Unlike other invisibility cloaks, this one endures eternally and never loses its power. Like its first keeper, you value refuge over conquest—the ability to disappear when you need to, to go on without being followed, and in time to greet what comes as an old friend. Of the three brothers, only he met a peaceful end; your instinct is for wisdom rather than power or return.",
-      "color": "#6b7b6b"
+      "color": "#8a9e8a"
     }
   }
 }

@@ -370,12 +370,12 @@
     "ravenclaw": {
       "name": "Ravenclaw",
       "description": "You value intelligence, creativity, and learning. Ravenclaw house is for the wise and curious. You love knowledge for its own sake and are never afraid to ask the big questions.",
-      "color": "#5b7ba8"
+      "color": "#6b8bb8"
     },
     "slytherin": {
       "name": "Slytherin",
       "description": "You value ambition, cunning, and resourcefulness. Slytherin house produces leaders who know how to get things done. You are determined to succeed and are proud of who you are.",
-      "color": "#3d8b5a"
+      "color": "#52a870"
     }
   }
 }
