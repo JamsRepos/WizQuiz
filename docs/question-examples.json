@@ -1,0 +1,34 @@
+[
+  {
+    "id": "q1",
+    "text": "You find a lost wallet on the street. What do you do?",
+    "answers": [
+      {
+        "text": "Turn it in to the authorities immediately",
+        "points": { "hufflepuff": 3, "gryffindor": 1 }
+      },
+      {
+        "text": "Try to find the owner yourself",
+        "points": { "gryffindor": 3, "ravenclaw": 1 }
+      },
+      {
+        "text": "Keep it if no one is looking",
+        "points": { "slytherin": 3 }
+      },
+      {
+        "text": "Analyze the contents to determine the best course of action",
+        "points": { "ravenclaw": 3, "slytherin": 1 }
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "text": "Which quality do you value most in a friend?",
+    "answers": [
+      { "text": "Courage to stand up for you", "points": { "gryffindor": 3 } },
+      { "text": "Loyalty no matter what", "points": { "hufflepuff": 3 } },
+      { "text": "Honest and thoughtful advice", "points": { "ravenclaw": 3 } },
+      { "text": "Ambition that pushes you both", "points": { "slytherin": 3 } }
+    ]
+  }
+]

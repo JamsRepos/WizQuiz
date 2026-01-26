@@ -1,0 +1,28 @@
+{
+  "id": "your-quiz-id",
+  "title": "Your Quiz Title",
+  "description": "Short description of the quiz.",
+  "icon": "✨",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Your first question?",
+      "answers": [
+        { "text": "Option A", "points": { "resultKey1": 2 } },
+        { "text": "Option B", "points": { "resultKey2": 2 } }
+      ]
+    }
+  ],
+  "results": {
+    "resultKey1": {
+      "name": "Result One",
+      "description": "Description for result one.",
+      "color": "#hexcolor"
+    },
+    "resultKey2": {
+      "name": "Result Two",
+      "description": "Description for result two.",
+      "color": "#hexcolor"
+    }
+  }
+}

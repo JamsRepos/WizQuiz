@@ -1,0 +1,380 @@
+{
+  "id": "sorting-hat",
+  "title": "Sorting Hat Quiz",
+  "description": "Discover which Hogwarts house you belong to",
+  "icon": "🎩",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What quality do you value most in yourself?",
+      "answers": [
+        { "text": "Bravery and courage", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Intelligence and wisdom", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Loyalty and fairness", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Ambition and resourcefulness", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "You find a lost wallet on the street. What do you do?",
+      "answers": [
+        { "text": "Turn it in to the authorities immediately", "points": { "gryffindor": 1, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Try to find the owner yourself", "points": { "gryffindor": 3, "hufflepuff": 1, "ravenclaw": 1, "slytherin": 0 } },
+        { "text": "Keep it if no one is looking", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } },
+        { "text": "Analyze the contents to determine the best course of action", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 1 } }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "In a crisis, you are most likely to:",
+      "answers": [
+        { "text": "Act first and think later", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
+        { "text": "Protect those you care about", "points": { "gryffindor": 1, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Devise a careful plan", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 2 } },
+        { "text": "Ensure you come out on top", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Which would you rather be known for?",
+      "answers": [
+        { "text": "Being fearless", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Being the smartest in the room", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 1 } },
+        { "text": "Being the most dependable friend", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Being the most successful", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Pick a magical object:",
+      "answers": [
+        { "text": "Sword", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Book", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Cup", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Locket", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Your friend is being unfairly treated. You:",
+      "answers": [
+        { "text": "Confront the person responsible immediately", "points": { "gryffindor": 3, "hufflepuff": 1, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Offer comfort and stand by them", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Find evidence to prove the injustice", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 1 } },
+        { "text": "Plan how to get back at the offender", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Which trait do you find hardest to tolerate in others?",
+      "answers": [
+        { "text": "Cowardice", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Dishonesty", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Ignorance", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Weakness", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "In a group project, you typically:",
+      "answers": [
+        { "text": "Take the lead and make bold decisions", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
+        { "text": "Make sure everyone is included and happy", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Research and plan the best approach", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Ensure your contributions get recognized", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "You are offered power in exchange for a moral compromise. You:",
+      "answers": [
+        { "text": "Refuse and fight against it", "points": { "gryffindor": 3, "hufflepuff": 1, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Refuse; your values are not for sale", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Consider whether the compromise is truly wrong", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Consider whether the power is worth it", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "Your ideal weekend involves:",
+      "answers": [
+        { "text": "Adventure and trying something risky", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Spending time with friends and family", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Learning something new or reading", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Working toward a personal goal", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q11",
+      "text": "Which historical figure do you admire most?",
+      "answers": [
+        { "text": "A warrior or revolutionary", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "A humanitarian or peacemaker", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "A philosopher or scientist", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "A ruler or strategist", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q12",
+      "text": "When someone disagrees with you, you:",
+      "answers": [
+        { "text": "Stand your ground and argue your point", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 1, "slytherin": 0 } },
+        { "text": "Listen and try to find common ground", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Present evidence and logic", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Decide whether the fight is worth your time", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q13",
+      "text": "Which virtue matters most to you?",
+      "answers": [
+        { "text": "Courage", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Kindness", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Wisdom", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Determination", "points": { "gryffindor": 1, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q14",
+      "text": "You see someone cheating to get ahead. You:",
+      "answers": [
+        { "text": "Confront them publicly", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Report it to someone in authority", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 1, "slytherin": 0 } },
+        { "text": "Gather proof before acting", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Focus on beating them fairly anyway", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 2 } }
+      ]
+    },
+    {
+      "id": "q15",
+      "text": "Your patronus would likely be:",
+      "answers": [
+        { "text": "A lion or eagle", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "A badger or dog", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "An owl or cat", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "A serpent or fox", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q16",
+      "text": "You could save someone from real harm, but only by breaking a promise you made to someone else. What weighs heavier?",
+      "answers": [
+        { "text": "I keep my word, even when it costs me", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "I act to stop the harm and face the consequences", "points": { "gryffindor": 3, "hufflepuff": 1, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "I search for a way to do both, or to minimise the breach", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "It depends who is more important to me long-term", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q17",
+      "text": "You're certain you're right about something important, but everyone else disagrees. What do you do?",
+      "answers": [
+        { "text": "Stand your ground and keep arguing until they see it", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
+        { "text": "Explain your view once clearly, then accept the outcome", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Look for a middle way so nobody feels dismissed", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 1, "slytherin": 0 } },
+        { "text": "Back down if staying alone would cost you too much", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q18",
+      "text": "Your biggest fear about failing at something that really matters to you is that …",
+      "answers": [
+        { "text": "… I’ll never know whether I could have succeeded", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "… I’ll have let down people who depended on me", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "… I’ll have missed a chance to understand something important", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "… others will think less of me or I’ll lose ground", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q19",
+      "text": "You discover something that could help many people but would ruin one person who doesn’t deserve it. You …",
+      "answers": [
+        { "text": "Reveal it; the greater good matters more", "points": { "gryffindor": 2, "hufflepuff": 0, "ravenclaw": 2, "slytherin": 0 } },
+        { "text": "Protect the one; you won’t trade an innocent for the many", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Look for a way to lessen the harm to both sides", "points": { "gryffindor": 0, "hufflepuff": 1, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Use the discovery to get something you need before deciding", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q20",
+      "text": "When you realise you were wrong about something important, what’s hardest?",
+      "answers": [
+        { "text": "Admitting it out loud and changing course", "points": { "gryffindor": 3, "hufflepuff": 1, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Knowing you may have hurt or misled someone", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Working out why you were wrong so it doesn’t happen again", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "The idea that others might see you as weak or foolish", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q21",
+      "text": "You have one year to leave a real mark. How do you use it?",
+      "answers": [
+        { "text": "One bold move that everyone will remember", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
+        { "text": "Steady, unseen work that improves the lives of people around you", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Creating or discovering something that outlasts you", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Building a position so you can do much more in the years after", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q22",
+      "text": "You find out your friends are doing something you think is wrong. You …",
+      "answers": [
+        { "text": "Call it out, even if it means losing them", "points": { "gryffindor": 3, "hufflepuff": 1, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Try to understand why, then gently steer them another way", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Work out whether it’s really wrong before you act", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Step back and protect your own reputation", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q23",
+      "text": "Under long-running stress, you usually …",
+      "answers": [
+        { "text": "Dig in and fight harder", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
+        { "text": "Rely on others and make sure they can rely on you", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Withdraw to think and plan before doing anything", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Focus on what you can control and on exit routes", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q24",
+      "text": "The mentor you’d actually choose would be someone who …",
+      "answers": [
+        { "text": "Has been through the fire and isn’t afraid to push you", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Is patient, kind, and believes in you before you’ve proved anything", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Makes you question every assumption and think for yourself", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Has real power and can open doors", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q25",
+      "text": "You’re most likely to look back and regret …",
+      "answers": [
+        { "text": "A moment when you didn’t act", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "A time you hurt someone you care about", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "A chance you didn’t take to understand something deeper", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "An opportunity you didn’t take for yourself", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q26",
+      "text": "Two people you care about are in real conflict. You …",
+      "answers": [
+        { "text": "Try to mediate so both feel heard and find common ground", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Pick a side and stand by it", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
+        { "text": "Understand both sides before saying anything", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Stay out of it unless it starts to affect you", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q27",
+      "text": "You have to choose between a safe option and a risky one with a much better payoff. You …",
+      "answers": [
+        { "text": "Usually take the risk; playing it safe means never really living", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Think about who else would be hurt if the risk fails", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Weigh the odds and the upside as well as I can, then decide", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 1 } },
+        { "text": "Take the risk if I can stack the odds in my favour first", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q28",
+      "text": "You find it harder to trust people who …",
+      "answers": [
+        { "text": "Have broken a promise or let someone down", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Won’t take a stand when it matters", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Don’t care whether what they say is true or reasoned", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Have no ambition or drive to get anywhere", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q29",
+      "text": "When a big project or chapter ends, you’re most likely to feel …",
+      "answers": [
+        { "text": "Restless for the next challenge", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
+        { "text": "Grateful for the people who were part of it", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Curious what you’d do differently next time", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Focused on what it unlocks for you next", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q30",
+      "text": "You have to give someone difficult feedback that might hurt them. What’s hardest?",
+      "answers": [
+        { "text": "Being direct instead of softening it so much it’s meaningless", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Knowing they might feel hurt or rejected", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Making sure the feedback is fair and accurate, not just your bias", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Managing how it affects your relationship or your standing", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q31",
+      "text": "You did something that mattered, but only one person could confirm it—and they’re a rival who never will. You …",
+      "answers": [
+        { "text": "Refuse to let it go unspoken; you find another way to show the truth", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Accept it; the people who know you don’t need proof", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Treat it as data: some truths are never recognised", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Make sure your next move leaves no doubt who’s capable", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q32",
+      "text": "When you’re bored, you’re most likely to …",
+      "answers": [
+        { "text": "Seek out something risky or intense", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Reach out to someone", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Dive into a puzzle, idea, or something that makes you think", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Plan the next step toward a goal", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q33",
+      "text": "Someone you respect has wronged you. What’s hardest to face?",
+      "answers": [
+        { "text": "Confronting them and risking the relationship", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Forgiving when they haven’t really owned it", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Deciding whether they’re still worth your respect", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Admitting they had power over you", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q34",
+      "text": "In a competition, you’d rather lose fairly than win using a tactic that’s allowed but feels underhand. How true is that?",
+      "answers": [
+        { "text": "Completely true; how you win is part of who you are", "points": { "gryffindor": 2, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Mostly true; I’d feel wrong winning that way", "points": { "gryffindor": 2, "hufflepuff": 2, "ravenclaw": 1, "slytherin": 0 } },
+        { "text": "It depends on the stakes and the exact tactic", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 2, "slytherin": 2 } },
+        { "text": "Winning is what matters; the rest is noise", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    },
+    {
+      "id": "q35",
+      "text": "A friend confides a secret that, if it came out, would hurt someone you both care about. You …",
+      "answers": [
+        { "text": "Keep it, no matter how hard that is", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Tell the harmed person if you decide they have a right to know", "points": { "gryffindor": 2, "hufflepuff": 0, "ravenclaw": 2, "slytherin": 0 } },
+        { "text": "Push your friend to come clean rather than carrying it yourself", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Hold it only as long as it doesn’t damage your own position", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+      ]
+    }
+  ],
+  "results": {
+    "gryffindor": {
+      "name": "Gryffindor",
+      "description": "You value bravery, chivalry, and determination. Gryffindor house is where the daring and bold thrive. You are not afraid to stand up for what is right, even when it is difficult or dangerous.",
+      "color": "#b85450"
+    },
+    "hufflepuff": {
+      "name": "Hufflepuff",
+      "description": "You value loyalty, patience, and fair play. Hufflepuff house prizes hard work and dedication. You are the friend everyone can count on and you believe in treating people with kindness.",
+      "color": "#d4a84b"
+    },
+    "ravenclaw": {
+      "name": "Ravenclaw",
+      "description": "You value intelligence, creativity, and learning. Ravenclaw house is for the wise and curious. You love knowledge for its own sake and are never afraid to ask the big questions.",
+      "color": "#5b7ba8"
+    },
+    "slytherin": {
+      "name": "Slytherin",
+      "description": "You value ambition, cunning, and resourcefulness. Slytherin house produces leaders who know how to get things done. You are determined to succeed and are proud of who you are.",
+      "color": "#3d8b5a"
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "id": "patronus",
+  "title": "Patronus Quiz",
+  "description": "Discover what form your Patronus would take",
+  "icon": "🦌",
+  "questions": [
+    {
+      "id": "p1",
+      "text": "When you think of your happiest memory, what feeling is at the centre?",
+      "answers": [
+        { "text": "Protecting or guiding someone I care about", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "Laughing with friends, carefree and silly", "points": { "stag": 0, "otter": 3, "hare": 1, "phoenix": 0, "wolf": 0 } },
+        { "text": "Being alone in nature or finally free from pressure", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Getting back up after a fall and feeling stronger", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 1 } },
+        { "text": "Standing with my people; belonging and loyalty", "points": { "stag": 1, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "In a crisis, your first instinct is to:",
+      "answers": [
+        { "text": "Put yourself between the danger and others", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 2 } },
+        { "text": "Lighten the mood or find a clever way through", "points": { "stag": 0, "otter": 3, "hare": 1, "phoenix": 0, "wolf": 0 } },
+        { "text": "Move fast; get out or find cover", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Endure; you know you can outlast it", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Find your group and act together", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Which animal do you feel drawn to?",
+      "answers": [
+        { "text": "Stag or deer", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0, "doe": 0, "cat": 0, "horse": 0, "swan": 0, "fox": 0, "weasel": 0, "lynx": 0, "boar": 0, "goat": 0, "dolphin": 0, "dog": 0 } },
+        { "text": "Doe or gentle deer", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0, "doe": 3, "cat": 0, "horse": 0, "swan": 0, "fox": 0, "weasel": 0, "lynx": 0, "boar": 0, "goat": 0, "dolphin": 0, "dog": 0 } },
+        { "text": "Otter or dolphin", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0, "doe": 0, "cat": 0, "horse": 0, "swan": 0, "fox": 0, "weasel": 0, "lynx": 0, "boar": 0, "goat": 0, "dolphin": 2, "dog": 0 } },
+        { "text": "Hare, rabbit, or fox", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0, "doe": 0, "cat": 0, "horse": 0, "swan": 0, "fox": 2, "weasel": 0, "lynx": 0, "boar": 0, "goat": 0, "dolphin": 0, "dog": 0 } },
+        { "text": "Phoenix or eagle", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0, "doe": 0, "cat": 0, "horse": 0, "swan": 0, "fox": 0, "weasel": 0, "lynx": 0, "boar": 0, "goat": 0, "dolphin": 0, "dog": 0 } },
+        { "text": "Wolf or dog", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 2, "doe": 0, "cat": 0, "horse": 0, "swan": 0, "fox": 0, "weasel": 0, "lynx": 0, "boar": 0, "goat": 0, "dolphin": 0, "dog": 3 } },
+        { "text": "Cat or lynx", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0, "doe": 0, "cat": 3, "horse": 0, "swan": 0, "fox": 0, "weasel": 0, "lynx": 2, "boar": 0, "goat": 0, "dolphin": 0, "dog": 0 } },
+        { "text": "Horse or goat", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0, "doe": 0, "cat": 0, "horse": 3, "swan": 0, "fox": 0, "weasel": 0, "lynx": 0, "boar": 0, "goat": 2, "dolphin": 0, "dog": 0 } },
+        { "text": "Swan", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0, "doe": 0, "cat": 0, "horse": 0, "swan": 3, "fox": 0, "weasel": 0, "lynx": 0, "boar": 0, "goat": 0, "dolphin": 0, "dog": 0 } },
+        { "text": "Weasel", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0, "doe": 0, "cat": 0, "horse": 0, "swan": 0, "fox": 0, "weasel": 3, "lynx": 0, "boar": 0, "goat": 0, "dolphin": 0, "dog": 0 } },
+        { "text": "Boar", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0, "doe": 0, "cat": 0, "horse": 0, "swan": 0, "fox": 0, "weasel": 0, "lynx": 0, "boar": 3, "goat": 0, "dolphin": 0, "dog": 0 } }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Your closest friends would say you are:",
+      "answers": [
+        { "text": "The one who looks out for everyone", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "The one who makes everyone laugh", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The one who needs space but is always there when it matters", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "The one who never stays down", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "The one who is fiercely loyal to the group", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "What kind of weather feels most like you?",
+      "answers": [
+        { "text": "Clear dawn; calm and watchful", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Sunny and breezy; playful and bright", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Wind and open sky; freedom and movement", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Storm breaking; power and renewal", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Winter night; sharp, alert, pack-close", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p6",
+      "text": "When you comfort someone you care about, you tend to:",
+      "answers": [
+        { "text": "Offer quiet strength and presence", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "Distract them with humour or fun", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Give them space but make sure they know you're there", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Remind them they've survived hard things before", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Show up and stand with them, no questions asked", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p7",
+      "text": "Your ideal place to recharge is:",
+      "answers": [
+        { "text": "Somewhere I can keep an eye on things and feel responsible", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Around people I love, doing something light and easy", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "Outside, alone or with one person, with room to move", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Somewhere I can reflect and come back stronger", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "With my inner circle, no outsiders", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p8",
+      "text": "Which quote feels most true to you?",
+      "answers": [
+        { "text": "“I will stand between you and harm.”", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "“Laughter is the best way to get through the dark.”", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "“I need to move. I need to breathe.”", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "“From the ashes, I rise.”", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "“We are stronger together.”", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p9",
+      "text": "In a conflict, you are most likely to:",
+      "answers": [
+        { "text": "Step in to protect the vulnerable side", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Try to defuse it with humour or a fresh angle", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Step back and only engage if you must", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Face it head-on and come out the other side", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Side with your people and stand firm", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p10",
+      "text": "What do you value most in a friendship?",
+      "answers": [
+        { "text": "Knowing they can rely on you when it matters", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "Shared laughter and never being bored together", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Respect for each other's need for space", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Someone who gets that you've been through fire", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Unshakeable loyalty; ride or die", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p11",
+      "text": "When you look back at your lowest moment, what pulled you through?",
+      "answers": [
+        { "text": "Someone needed me; I couldn't give up", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "Finding something to laugh about or look forward to", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Escaping to a place or state of mind where I could breathe", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Knowing that I had survived before and would again", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "My people; I wasn't alone", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p12",
+      "text": "If your Patronus could speak one sentence to your younger self, what would it say?",
+      "answers": [
+        { "text": "“You will learn to protect what matters.”", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "“Don't forget to play.”", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "“It's okay to run when you need to.”", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "“You will rise from this.”", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "“Your pack is coming.”", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p13",
+      "text": "What kind of hero do you admire most?",
+      "answers": [
+        { "text": "The guardian who sacrifices for others", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The trickster who wins with wit and heart", "points": { "stag": 0, "otter": 3, "hare": 1, "phoenix": 0, "wolf": 0 } },
+        { "text": "The survivor who escapes and finds freedom", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "The one who rises again after defeat", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "The one who leads the pack through the dark", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p14",
+      "text": "When you imagine casting a Patronus, what do you feel first?",
+      "answers": [
+        { "text": "A surge of responsibility; someone or something worth guarding", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "A bubble of joy or silliness; a moment that made you laugh", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "A sense of open space and the wind; freedom", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "The heat of getting back up; you've been here before", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "The warmth of your people around you", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p15",
+      "text": "You have one day with no obligations. How do you spend it?",
+      "answers": [
+        { "text": "Checking on people I care about; making sure everyone's okay", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "With friends, doing something fun or silly", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Out in nature or on the move, with no schedule", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Resting and reflecting; rebuilding", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "With my closest few; quality time, no outsiders", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p16",
+      "text": "Someone says you're “too much” (too intense, too loyal, too guarded, etc.). What stings most?",
+      "answers": [
+        { "text": "Being told you care too much about others", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Being told you're not serious enough", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Being told you're too distant or hard to reach", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Being told you don't know when to quit", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Being told you're too loyal to your own", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p17",
+      "text": "In your dreams, you are often:",
+      "answers": [
+        { "text": "Leading someone to safety or standing watch", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Playing, exploring, or in water or sunlight", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Running, flying, or moving through open space", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Rising from fire or ruin, starting again", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "In a group, a pack, hunting or travelling together", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p18",
+      "text": "What would you find hardest to forgive in yourself?",
+      "answers": [
+        { "text": "Failing to protect someone when I could have", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Killing the joy in a room or in someone else", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Caging myself or someone else when we needed freedom", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Giving up instead of rising again", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Betraying or abandoning my people", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p19",
+      "text": "A Dementor is coming. What memory do you reach for?",
+      "answers": [
+        { "text": "The moment I stood between danger and someone I love", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "The time we couldn't stop laughing", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The day I escaped and felt the wind again", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "The moment I got back up after everyone thought I was done", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "The night we all came through together", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p20",
+      "text": "What do you need most from the people who love you?",
+      "answers": [
+        { "text": "To let me take care of them when they need it", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "To laugh with me and not take everything so seriously", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "To give me space without taking it personally", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "To believe I'll come back, no matter how bad it gets", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "To choose me as firmly as I choose them", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p21",
+      "text": "Which season holds your favourite kind of happiness?",
+      "answers": [
+        { "text": "Early autumn; calm, watchful, harvest and home", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Summer; long days, warmth, play", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Spring; first warmth, everything moving again", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "After the storm; clear sky, renewal", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Deep winter; sharp air, the people who stay", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p22",
+      "text": "You're describing yourself to a stranger. What do you say first?",
+      "answers": [
+        { "text": "I'm the person people lean on", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "I like to keep things fun", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "I need my freedom", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "I don't stay down", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "I'm loyal to my people", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p23",
+      "text": "When you've hurt someone you care about, you tend to:",
+      "answers": [
+        { "text": "Make it right by being there and proving you're reliable again", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Try to lighten the mood but also say you're sorry", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Give them space and show up when they're ready", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Face it, learn, and show you've changed", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Reaffirm your loyalty; you're still there", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p24",
+      "text": "What kind of story do you return to again and again?",
+      "answers": [
+        { "text": "The guardian who sacrifices for the greater good", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The comedy or friendship that never gets old", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The one who escapes and finds a new life", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "The underdog who rises from defeat", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "The crew or family that faces everything together", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p25",
+      "text": "Your Patronus is a mirror of your happiest self. What does yours show?",
+      "answers": [
+        { "text": "Protector; steady and shining", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Playful; clever and bright", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Free; swift and untamed", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Reborn; fierce and enduring", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Pack; loyal and fierce", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p26",
+      "text": "Someone you love is making a choice you disagree with. You:",
+      "answers": [
+        { "text": "Try to guide them toward what you see as safer or better", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Share your view but keep the tone light; you don't want to push", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Accept it; everyone has the right to choose their path", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Tell them you'll be there no matter how it turns out", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 1 } },
+        { "text": "Stand by them even if you disagree; loyalty first", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p27",
+      "text": "What frightens you most in the dark?",
+      "answers": [
+        { "text": "Not being able to protect the people I care about", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Losing the ability to find joy or laugh", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Being trapped or caged", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Never getting back up after a fall", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Being alone; my pack gone", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p28",
+      "text": "Which element do you feel most connected to?",
+      "answers": [
+        { "text": "Earth; steady, grounded, sheltering", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Water; flowing, playful, adaptable", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Wind; movement, freedom, change", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Fire; destruction and renewal", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "The pack; the bond between beings", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p29",
+      "text": "When you achieve something big, your first instinct is to:",
+      "answers": [
+        { "text": "Share the credit with those who made it possible", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "Celebrate with the people who matter", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Enjoy the freedom or peace it brings", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Use it as fuel for the next challenge", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Make sure my people benefit", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p30",
+      "text": "What would make you feel most at peace?",
+      "answers": [
+        { "text": "Knowing everyone I love is safe", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "A day of laughter with no worries", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Open road or open sky; nowhere I have to be", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Knowing I've survived my worst and can do it again", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "My people around me, no one missing", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p31",
+      "text": "If you could only keep one quality in a crisis, it would be:",
+      "answers": [
+        { "text": "The ability to protect others", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The ability to find light in the dark", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The ability to move, adapt, escape", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "The ability to rise again", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "The bonds that hold my pack together", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p32",
+      "text": "What do you hope people say about you when you're not there?",
+      "answers": [
+        { "text": "That they could always count on me", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
+        { "text": "That I made them laugh", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "That I respected their freedom", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "That I never gave up", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "That I was loyal to the end", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p33",
+      "text": "You're at a crossroads. What guides you most?",
+      "answers": [
+        { "text": "Who needs me and where I can do the most good", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Where I'll find joy and good company", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Which path gives me room to breathe", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Which path lets me grow from the burn", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Where my people are going", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p34",
+      "text": "What would your Patronus be defending when it appears?",
+      "answers": [
+        { "text": "The people and places I've promised to protect", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The joy and laughter we've built together", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "The freedom to run and to choose", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "The chance to rise again", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "The pack; no one gets left behind", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    },
+    {
+      "id": "p35",
+      "text": "When you imagine your Patronus taking form, what do you see first?",
+      "answers": [
+        { "text": "Antlers or a steady, watchful presence", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Something sleek, playful, in water or light", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Swift legs, long ears; movement and escape", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Wings of flame; rising from embers", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Eyes in the dark; the pack moving as one", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
+      ]
+    }
+  ],
+  "results": {
+    "stag": {
+      "name": "Stag",
+      "description": "Your Patronus is a Stag. You are a natural guardian—steadfast, noble, and guided by the desire to protect what matters. Your happiest self is the one who stands between danger and those you love, offering quiet strength and a watchful presence. You are the person others lean on when the path is dark.",
+      "color": "#a89070"
+    },
+    "otter": {
+      "name": "Otter",
+      "description": "Your Patronus is an Otter. You are playful, clever, and fiercely loyal. Your happiest self is the one who finds light in the dark—through laughter, curiosity, and the joy of shared moments. You remind others that even in hard times, there is room for play and connection.",
+      "color": "#5b7ba8"
+    },
+    "hare": {
+      "name": "Hare",
+      "description": "Your Patronus is a Hare. You value freedom, intuition, and the open road. Your happiest self is the one who can move—swift, alert, and unbound. You need space to breathe and run, and you respect that need in others. Your strength lies in adaptability and the courage to escape when the cage closes in.",
+      "color": "#c4a574"
+    },
+    "phoenix": {
+      "name": "Phoenix",
+      "description": "Your Patronus is a Phoenix. You embody resilience and renewal. Your happiest self is the one who has risen from the ashes—again and again. You know that endings can become beginnings, and you carry that fire into every crisis. You are rare, enduring, and impossible to keep down.",
+      "color": "#d4a84b"
+    },
+    "wolf": {
+      "name": "Wolf",
+      "description": "Your Patronus is a Wolf. You are pack-hearted: loyal, fierce, and bound to the people you choose. Your happiest self is the one standing with your people—hunting, travelling, or simply being together through the long night. You protect your own and never leave them behind.",
+      "color": "#7a8580"
+    },
+    "doe": {
+      "name": "Doe",
+      "description": "Your Patronus is a Doe. You are gentle, devoted, and often a guide to others without needing to lead from the front. Your happiest self is the one that draws people toward safety and hope. Like the doe that leads to the sword in the pool, you illuminate the path when others are lost.",
+      "color": "#b8a898"
+    },
+    "cat": {
+      "name": "Cat",
+      "description": "Your Patronus is a Cat. You are independent, curious, and graceful under pressure. Your happiest self is the one that moves through the world on its own terms—observant, self-sufficient, and fiercely capable when it matters. You don't need a crowd to feel at home.",
+      "color": "#8b7a6a"
+    },
+    "horse": {
+      "name": "Horse",
+      "description": "Your Patronus is a Horse. You are free-spirited, strong-willed, and drawn to open spaces and clear purpose. Your happiest self is the one running toward what it wants—passionate, loyal to those who earn it, and unwilling to be reined in by fear or convention.",
+      "color": "#c9a227"
+    },
+    "swan": {
+      "name": "Swan",
+      "description": "Your Patronus is a Swan. You are graceful, devoted, and capable of fierce protection when your loved ones are threatened. Your happiest self is the one that glides through life with poise but will not hesitate to show strength when the waters get rough.",
+      "color": "#d4c4a8"
+    },
+    "fox": {
+      "name": "Fox",
+      "description": "Your Patronus is a Fox. You are clever, quick-witted, and adaptable. Your happiest self is the one that finds a way through where others see walls—resourceful, playful, and never quite where your opponents expect.",
+      "color": "#b85450"
+    },
+    "weasel": {
+      "name": "Weasel",
+      "description": "Your Patronus is a Weasel. You are loyal, inquisitive, and often underestimated. Your happiest self is the one that gets things done without fuss—steadfast for your family and your principles, with a sharp mind and a willingness to stand up when it counts.",
+      "color": "#9a8b7a"
+    },
+    "lynx": {
+      "name": "Lynx",
+      "description": "Your Patronus is a Lynx. You are observant, independent, and dignified. Your happiest self is the one that sees what others miss and moves with quiet confidence. You don't need to be loud to be respected; your presence and judgment speak for you.",
+      "color": "#a89070"
+    },
+    "boar": {
+      "name": "Boar",
+      "description": "Your Patronus is a Boar. You are determined, brave, and straightforward. Your happiest self is the one that charges head-first toward what matters—unwavering in loyalty and not easily swayed from the path you've chosen.",
+      "color": "#8b6a5a"
+    },
+    "goat": {
+      "name": "Goat",
+      "description": "Your Patronus is a Goat. You are stubborn in the best way: persistent, individual, and unafraid of the rugged path. Your happiest self is the one that climbs where others won't and stands firm on the high ground, sure of itself and its own.",
+      "color": "#9a9088"
+    },
+    "dolphin": {
+      "name": "Dolphin",
+      "description": "Your Patronus is a Dolphin. You are intelligent, sociable, and bring a sense of play and connection to everything you do. Your happiest self is the one that moves through life with curiosity and warmth, helping others find their way and never losing sight of joy.",
+      "color": "#6b8fa3"
+    },
+    "dog": {
+      "name": "Dog",
+      "description": "Your Patronus is a Dog. You are loyal, brave, and devoted to the people you love. Your happiest self is the one that stands by its pack through thick and thin—trustworthy, spirited, and always ready to leap into the fray when it matters.",
+      "color": "#b89450"
+    }
+  }
+}

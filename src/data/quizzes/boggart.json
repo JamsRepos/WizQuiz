@@ -1,0 +1,540 @@
+{
+  "id": "boggart",
+  "title": "Boggart Quiz",
+  "description": "Discover what form your Boggart would take—your deepest fear made visible",
+  "icon": "🎭",
+  "questions": [
+    {
+      "id": "b1",
+      "text": "What would you most dread seeing when a wardrobe creaks open?",
+      "answers": [
+        { "text": "The people I love, dead or gone", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A hooded figure; cold, despair, and the worst of my past", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Someone in power, judging me and finding me wanting", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A creature or monster coming for me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Myself transformed—something in me I can't control", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Death itself—the end, the reaper", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "An empty room; everyone has left and no one is coming", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Walls closing in; I can't move or get out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Proof that I've failed everyone who depended on me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Everyone seeing the real me—and turning away", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b2",
+      "text": "When you wake from a bad dream, what lingers longest?",
+      "answers": [
+        { "text": "The image of someone I care about in danger or gone", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A feeling of cold and hopelessness I can't name", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being laughed at or humiliated by people who matter", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 1 } },
+        { "text": "Something chasing me and gaining", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Doing something terrible and not being able to stop", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Dying or the moment everything stops", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Calling for someone and no one answering", "points": { "loss": 1, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being stuck in a place I can't leave", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Realising I've wasted my chance and it's too late", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "My secrets or flaws on display for everyone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b3",
+      "text": "What keeps you up at night?",
+      "answers": [
+        { "text": "Worrying about the people I love and whether they're safe", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Old pain or regret that feels like it's still happening", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "What someone in power will think or do", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A sense that something bad is out there, waiting", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I might lose control of myself", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That time is running out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 1, "exposed": 0 } },
+        { "text": "That one day no one will be left who really knows me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm stuck and things will never change", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm not good enough and everyone will see it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 1 } },
+        { "text": "That someone will see through the version of me I show", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b4",
+      "text": "In a room full of people, what would make you want to disappear?",
+      "answers": [
+        { "text": "The thought that I could lose any of them", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A wave of sadness or dread I can't explain", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being singled out by someone in authority and found lacking", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Feeling like prey—like something is watching", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Worrying I might say or do something I'll regret", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Remembering that none of this lasts", "points": { "loss": 0, "dementor": 1, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Feeling that I don't really belong—I'm already alone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Feeling trapped by the crowd and the expectations", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing I'm about to disappoint someone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "The idea that they might see the real me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b5",
+      "text": "What would make you cast Riddikulus—turn the fear into something silly?",
+      "answers": [
+        { "text": "Seeing my loved ones hurt—I'd make them laugh instead", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The cold and the dread—I'd turn it into a joke", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The judging figure—I'd make them ridiculous", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The monster—I'd shrink it or give it roller skates", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The thing I might become—I'd make it absurd", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Death—I'd dress it in something silly", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The empty room—I'd fill it with cartoon friends", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The walls—I'd turn them into rubber or glitter", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "The proof of my failure—I'd make it a comedy", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "The exposed me—I'd make it a clown", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b6",
+      "text": "What would you find hardest to confess to someone you trust?",
+      "answers": [
+        { "text": "How much I'm afraid of losing them", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I sometimes feel empty or haunted by the past", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm scared of being judged or criticised", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 1 } },
+        { "text": "That certain things make me feel like something is after me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm afraid of what I'm capable of", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 1 } },
+        { "text": "That I think about death more than I let on", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm scared of ending up alone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I feel stuck and don't see a way out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm afraid I'll let them down", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Something I've hidden about myself that might change how they see me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b7",
+      "text": "When you're under stress, what thought sneaks in first?",
+      "answers": [
+        { "text": "What if something happens to them?", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "It's all pointless; the bad will swallow the good", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "I'm going to be found out or told off", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Something is going to get me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "I might snap and do something I can't take back", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Time is slipping away", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "No one will really be there for me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "I'm going to be stuck like this forever", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "I'm going to mess this up", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "They'll see I'm not who they think", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b8",
+      "text": "Which scenario would you find most unbearable?",
+      "answers": [
+        { "text": "Losing someone I love and not being able to say goodbye", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being sucked back into the worst period of my life", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being publicly humiliated by someone I respect", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 1 } },
+        { "text": "Being hunted by something I can't fight", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Harming someone I care about and not being able to stop", "points": { "loss": 1, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing exactly when and how I'll die", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being left by everyone and forgotten", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being imprisoned or unable to escape a situation", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Failing when everyone was counting on me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Being truly known and rejected for it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b9",
+      "text": "What would you rather not face in a mirror?",
+      "answers": [
+        { "text": "The reflection of someone I've lost", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The version of me from my worst memories", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Someone I've failed or disappointed judging me", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 1, "exposed": 0 } },
+        { "text": "Something behind me, about to strike", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Myself changing into something I don't recognise", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Myself older, closer to the end", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Only myself—no one else in the frame", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Myself trapped behind the glass", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "The face of someone I let down", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "The real me, with no mask", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b10",
+      "text": "What do you avoid thinking about when you can?",
+      "answers": [
+        { "text": "A future without the people I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The things that happened that I can't fix", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "What certain people really think of me", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "What might be lurking when the lights go out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "What I might do if I lost my grip", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The fact that one day I won't exist", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I might end up with no one", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I might never get free of this", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm not enough", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Who I am when no one is watching", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b11",
+      "text": "You have one minute left before something terrible happens. What is it?",
+      "answers": [
+        { "text": "I'm about to lose someone and I can't reach them", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The past is about to swallow me again", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "I'm about to be exposed or condemned", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 1 } },
+        { "text": "Something is coming and I can't escape it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "I'm about to lose control of myself", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My time is up", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Everyone is going to leave and I'll be alone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The door is about to close and I'll be trapped", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "I'm about to fail in a way that can't be undone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "The truth about me is about to come out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b12",
+      "text": "What would make you feel truly helpless?",
+      "answers": [
+        { "text": "Not being able to protect or save someone I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being dragged down by memories I can't escape", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being at the mercy of someone who has power over me", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 1, "failure": 0, "exposed": 0 } },
+        { "text": "Being hunted by something I can't fight or outrun", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being unable to stop myself from doing harm", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing death is coming and there's nothing to do", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Reaching out and no one being there", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Having no choices left; every door closed", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing I've ruined something I can't fix", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Being fully seen and having no way to hide", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b13",
+      "text": "If you could erase one kind of worry from your life, what would it be?",
+      "answers": [
+        { "text": "The worry that the people I love will be taken from me", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The weight of the past and the despair that comes with it", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The fear of being judged or rejected by people who matter", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 1 } },
+        { "text": "The sense that something bad is out there, waiting", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The fear that I might hurt someone or lose control", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The knowledge that everything ends", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The worry that I'll end up with no one", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The fear that I'm stuck and nothing will change", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "The worry that I'm not good enough", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "The fear that people will see who I really am", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b14",
+      "text": "When you imagine the worst that could happen, what do you see?",
+      "answers": [
+        { "text": "The people I love in danger or gone, and I'm too late", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being pulled under by the worst of my past", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being humiliated or destroyed by someone in power", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Something I can't fight catching up with me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Myself doing something unforgivable", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The moment of my own death", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A world where everyone has left and no one remembers me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A life with no way out and no choices", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Failing so badly that I can never repair it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Everyone seeing the real me and turning away", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    {
+      "id": "b15",
+      "text": "What would you rather never experience again?",
+      "answers": [
+        { "text": "The pain of losing someone I loved", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The depth of despair or hopelessness I once felt", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being humiliated or crushed by someone I looked up to", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The terror of being hunted or in mortal danger", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The moment I lost control and couldn't take it back", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Confronting the reality of death up close", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The feeling that no one was there for me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being trapped with no escape", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "The shame of failing when it mattered most", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Being exposed and rejected for who I am", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+      ]
+    },
+    { "id": "b16", "text": "What do you guard most carefully?", "answers": [
+        { "text": "The people I love and their safety", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My peace of mind—I don't let the past in", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My reputation and how I'm seen", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 1 } },
+        { "text": "My sense of safety—I avoid situations that feel dangerous", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My self-control—I keep a tight rein on my reactions", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The time I have—I don't waste it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My relationships—I'm scared of losing people", "points": { "loss": 2, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My options—I need to know I can leave", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "My track record—I can't afford to fail", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "My private self—I don't let everyone in", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b17", "text": "What would make you feel most at peace?", "answers": [
+        { "text": "Knowing everyone I love is safe and will stay", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Letting go of the past and feeling free of it", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being accepted and respected by those who matter", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing there's no threat—I'm safe", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing I'm in control of myself", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Making peace with mortality", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing I'm not alone and never will be", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing I have a way out of every situation", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing I've done right by everyone who depended on me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Being fully known and still chosen", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b18", "text": "What would you find hardest to forgive yourself for?", "answers": [
+        { "text": "Not being there when someone I love needed me", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Something I did in my worst period that I can't undo", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Letting someone down who had power over my fate", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 1, "exposed": 0 } },
+        { "text": "Running when I should have stood and fought", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Harming someone when I lost control", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 1, "exposed": 0 } },
+        { "text": "Wasting the time I had", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Pushing people away until I had no one", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Staying when I should have left—or leaving when I should have stayed", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Failing when it mattered most", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Hiding who I am and losing someone because of it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b19", "text": "What kind of story scares you most?", "answers": [
+        { "text": "One where the hero loses everyone they love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One where hope is destroyed and never returns", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One where the protagonist is humiliated and never recovers", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One where something is hunting them and won't stop", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One where the hero becomes the monster", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One where death wins and there's no escape", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One where they end up completely alone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One where they're trapped with no way out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "One where they fail and everything falls apart because of it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "One where they're exposed and then abandoned", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b20", "text": "Who or what would you least want to disappoint?", "answers": [
+        { "text": "The people I love—they're my whole world", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Myself—I've been through too much to give up now", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Someone in authority whose opinion I care about", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Myself—I need to know I can face anything", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The people who trust me to keep control", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The people who depend on me—I can't let them down", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "The few people who really know me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 2, "trapped": 0, "failure": 0, "exposed": 2 } },
+        { "text": "Myself—I need to believe I can get out of anything", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Anyone who believed in me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "The one person who saw the real me and stayed", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b21", "text": "What would you sacrifice almost anything to prevent?", "answers": [
+        { "text": "Losing the people I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Going back to the darkness I once knew", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being publicly shamed or destroyed by someone in power", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being at the mercy of something that wants to hurt me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Harming someone because I lost control", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Dying before I'm ready or before I've made my mark", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Ending up with no one who cares", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being trapped in a situation I can't leave", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Failing when everyone was counting on me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Being seen for who I really am and then rejected", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b22", "text": "When you feel unsafe, what's usually missing?", "answers": [
+        { "text": "The presence of the people I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Hope—the sense that things can get better", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Respect or approval from someone who matters", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Physical safety—a way to defend myself or escape", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The certainty that I'm in control of myself", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The sense that I have time", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing someone has my back", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A clear way out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "The sense that I'm capable of succeeding", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "A space where I don't have to perform", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b23", "text": "What would you refuse to watch in a Pensieve?", "answers": [
+        { "text": "The moment I lost someone I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The worst period of my life—I've already lived it", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A time I was humiliated in front of others", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 1 } },
+        { "text": "A time I was in real physical danger", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A time I lost control and hurt someone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A moment when I faced my own mortality", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A time when I realised I was completely alone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A time I was trapped with no escape", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "The moment I failed when it mattered most", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "A time my mask slipped and someone saw the real me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b24", "text": "What do you need to hear when you're at your lowest?", "answers": [
+        { "text": "That the people I love are safe and still here", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That the past doesn't have to define me", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm worthy of respect", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm safe and nothing is coming for me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm stronger than the thing inside me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I have time", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm not alone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That there's always a way out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm not a failure", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "That I'm enough as I am", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b25", "text": "What would make you feel most vulnerable?", "answers": [
+        { "text": "Imagining life without the people I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being alone with my thoughts when they turn dark", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Being judged by someone whose opinion I value", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Knowing something could hurt me and I can't stop it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Feeling my control slip", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Confronting the fact that I'm mortal", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Having no one to turn to", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Having no options and nowhere to go", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Being put in a position where I might fail", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Being seen without my defences up", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b26", "text": "Which Dementor would haunt you most?", "answers": [
+        { "text": "One that showed me the people I've lost", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One that dragged me into my worst memories", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One that showed me being humiliated and powerless", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One that made me feel like prey", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One that showed me the harm I could do", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One that showed me the moment of my death", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One that showed me everyone leaving", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "One that made me feel trapped forever", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "One that showed me my biggest failure", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "One that showed me rejected for who I really am", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b27", "text": "What keeps you from fully relaxing?", "answers": [
+        { "text": "Worry about the people I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The sense that the past could catch up", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Worry about what others think of me", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "A low-level sense that something could go wrong", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Fear of letting my guard down", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Awareness that time is passing", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Fear that if I'm not needed, I'll be left behind", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Fear of being stuck in this moment forever", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Worry that I'm not doing enough", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Fear that if I relax, my mask will slip", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b28", "text": "What would you fight hardest to protect?", "answers": [
+        { "text": "The people I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My chance at a better future—my hope", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My standing and how I'm seen", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My safety and my ability to escape", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My control over myself", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The time I have left", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My connections—the people who stay", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My freedom to leave", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "My record—I can't afford to fail", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "My private self—what only I know", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b29", "text": "What would the Mirror of Erised show you losing?", "answers": [
+        { "text": "The people I love—I'd see them gone", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "My peace—I'd see the past claiming me again", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Respect—I'd see everyone turning against me", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Safety—I'd see something coming for me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Myself—I'd see the monster I'm afraid of becoming", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Time—I'd see the end approaching", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Everyone—I'd see myself alone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Choice—I'd see myself trapped", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Success—I'd see myself failing", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Acceptance—I'd see myself exposed and rejected", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b30", "text": "What would you never want to see in a Prophecy about you?", "answers": [
+        { "text": "That I'll lose everyone I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'll never escape my past", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'll be humiliated or destroyed by someone in power", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That something will hunt me down", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'll become the thing I fear", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The exact moment of my death", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'll end up alone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'll be trapped with no way out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "That I'll fail when it matters most", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "That my true self will be revealed and rejected", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b31", "text": "What do you find hardest to accept about life?", "answers": [
+        { "text": "That the people I love won't always be there", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That the past can still shape and hurt me", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I can't control how others see me", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That danger can appear without warning", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I'm not fully in control of myself", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That everything ends", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That I might end up with no one", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "That some situations have no escape", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "That I might not be good enough", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "That being truly known might mean being left", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b32", "text": "What would make you feel most courageous?", "answers": [
+        { "text": "Standing between danger and someone I love", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Facing my past and not being consumed by it", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Speaking up to someone in power", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Standing my ground when something is coming for me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Facing the parts of myself I'm afraid of", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Staring down my own mortality", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Reaching out when I'm afraid of being left", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Stepping into a situation I could get stuck in", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Trying when I might fail", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Letting someone see the real me", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b33", "text": "What would your Boggart be defending—what would it use to hurt you?", "answers": [
+        { "text": "The image of my loved ones in pain or gone", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The weight of my worst memories and despair", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The judgement of someone whose opinion I fear", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The thing that's coming for me—the predator", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The version of me I'm afraid of becoming", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Death itself—the end", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The empty world—everyone gone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "The walls closing in—no way out", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Proof that I've failed everyone", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "The real me—exposed and rejected", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b34", "text": "If you had to face your Boggart tomorrow, what would you rehearse in your head?", "answers": [
+        { "text": "Turning my loved ones into something silly so the image can't hurt me", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Laughing at the darkness—making it ridiculous", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Making the judging figure slip on a banana peel", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Shrinking the beast or giving it roller skates", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Turning the monster-me into a joke", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Dressing death in something absurd", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Filling the empty room with something silly", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Making the walls melt or turn to glitter", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Turning my failure into a comedy", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Making the exposed me a clown", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]},
+    { "id": "b35", "text": "When you cast Riddikulus, what do you need the laughter to do?", "answers": [
+        { "text": "Break the hold of losing them—so I can breathe again", "points": { "loss": 3, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Chase away the despair—so the past can't pull me under", "points": { "loss": 0, "dementor": 3, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Strip the authority figure of power over me", "points": { "loss": 0, "dementor": 0, "authority": 3, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Make the threat harmless—so I'm not prey", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 3, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Show that the monster-me isn't the whole truth", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 3, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Let me face the end without being frozen by it", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 3, "alone": 0, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Fill the emptiness—so I'm not alone in the room", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 3, "trapped": 0, "failure": 0, "exposed": 0 } },
+        { "text": "Open a door—so I'm not trapped", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 3, "failure": 0, "exposed": 0 } },
+        { "text": "Make failure something I can survive", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 3, "exposed": 0 } },
+        { "text": "Make being seen feel safe instead of dangerous", "points": { "loss": 0, "dementor": 0, "authority": 0, "beast": 0, "moon": 0, "death": 0, "alone": 0, "trapped": 0, "failure": 0, "exposed": 3 } }
+    ]}
+  ],
+  "results": {
+    "loss": {
+      "name": "Loss of Loved Ones",
+      "description": "Your Boggart would show you the people you love—dead, gone, or beyond reach. Your deepest fear is losing those who matter most. You are fiercely attached and protective; the idea of being left without them is what the Boggart would use against you. Riddikulus might turn them into something silly or make them wave and laugh—anything to break the hold of that image.",
+      "color": "#a85058"
+    },
+    "dementor": {
+      "name": "Dementor / Fear Itself",
+      "description": "Your Boggart would take the form of a Dementor—or the cold, despair, and worst of your past made visible. Your deepest fear is not a single thing but the weight of memory and hopelessness. You know what it is to be haunted. Riddikulus might give the figure roller skates or a silly hat—anything to turn dread into something you can laugh at.",
+      "color": "#5b6b7a"
+    },
+    "authority": {
+      "name": "Authority or Judgement",
+      "description": "Your Boggart would become someone in power—judging you, humiliating you, or finding you wanting. Your deepest fear is being exposed as inadequate in the eyes of those who matter. You care about respect and standing. Riddikulus might dress that figure in something ridiculous or make them slip on a banana peel—so they lose their power over you.",
+      "color": "#8b7a6a"
+    },
+    "beast": {
+      "name": "Beast or Predator",
+      "description": "Your Boggart would take the form of a creature or monster—something coming for you. Your deepest fear is the physical threat: being hunted, attacked, or at the mercy of something you can't reason with. Riddikulus might shrink it, give it roller skates, or turn it into something harmless and absurd.",
+      "color": "#8b6a5a"
+    },
+    "moon": {
+      "name": "The Moon / Losing Control",
+      "description": "Your Boggart would show you transformed—or the part of yourself you're afraid of. Your deepest fear is losing control: becoming something you don't recognise or harming others despite yourself. You know there are shadows inside. Riddikulus might turn that version of you into something silly—so the fear loses its grip.",
+      "color": "#7a8580"
+    },
+    "death": {
+      "name": "Death",
+      "description": "Your Boggart would take the form of death itself—the end, the reaper, or your own mortality made visible. Your deepest fear is the stopping of everything: your own death or the fact that nothing lasts. Riddikulus might dress death in something absurd or give it a comedy routine—so you can face it with laughter instead of dread.",
+      "color": "#6b7a85"
+    },
+    "alone": {
+      "name": "Being Alone",
+      "description": "Your Boggart would show you an empty world—everyone gone, no one coming. Your deepest fear is abandonment: being left, forgotten, or never truly belonging. You need connection. Riddikulus might fill that emptiness with something silly—cartoon characters, dancing furniture—so the loneliness breaks.",
+      "color": "#5b7ba8"
+    },
+    "trapped": {
+      "name": "Being Trapped",
+      "description": "Your Boggart would show you trapped—walls closing in, no way out, no choices left. Your deepest fear is powerlessness: being stuck, imprisoned, or unable to change your situation. You need to feel that there is always a door. Riddikulus might turn the walls into rubber, glitter, or something that melts—so you get your escape back.",
+      "color": "#9a7b5a"
+    },
+    "failure": {
+      "name": "Failure",
+      "description": "Your Boggart would show you failing—letting down everyone who depended on you, or proof that you're not good enough. Your deepest fear is falling short when it matters. You hold yourself to a high standard. Riddikulus might turn that failure into a comedy—so you can see it as something survivable, even laughable.",
+      "color": "#b89450"
+    },
+    "exposed": {
+      "name": "Being Exposed",
+      "description": "Your Boggart would show the real you—seen by everyone, and rejected. Your deepest fear is being truly known and then abandoned or judged. You protect parts of yourself. Riddikulus might turn that exposed version into a clown or a caricature—so the fear of being seen loses its sting.",
+      "color": "#d4a84b"
+    }
+  }
+}
