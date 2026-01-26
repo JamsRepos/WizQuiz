@@ -1,8 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-export default defineConfig(({ mode }) => ({
+declare const process: { env: Record<string, string | undefined> }
+
+export default defineConfig(() => ({
   plugins: [react()],
-  base: mode === 'production' ? '/WizQuiz/' : '/',
+  // Root base for custom domain. Set VITE_BASE_URL=/WizQuiz/ in CI to keep github.io/WizQuiz/ working.
+  base: process.env.VITE_BASE_URL || '/',
   build: { outDir: 'dist' },
 }))
