@@ -43,8 +43,9 @@ export function buildShareUrl(
     includeBreakdown
   );
   const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '') || '';
-  const path = `${base}/quiz/${shareParams.quizId}/result/${shareParams.resultKey}`;
+  const path = `${base}/quiz/${shareParams.quizId}/result/${shareParams.resultKey}/${shareParams.level}`;
   params.delete('result');
+  params.delete('level');
   const query = params.toString();
   const origin = window.location.origin;
   return query ? `${origin}${path}?${query}` : `${origin}${path}`;

@@ -21,7 +21,9 @@ function copyIndexTo404() {
   }
 }
 
-/** Generate one index.html per quiz result for Discord/social embeds (og/twitter meta). */
+const QUIZ_LEVELS = ['short', 'full'] as const
+
+/** Generate one index.html per quiz result + level for Discord/social embeds (og/twitter meta). */
 function generateResultEmbedPages() {
   return {
     name: 'generate-result-embed-pages',
@@ -48,33 +50,62 @@ function generateResultEmbedPages() {
         for (const [resultKey, result] of Object.entries(results)) {
           if (!result?.name) continue
           const resultName = result.name
-          const ogTitle = `I just completed the ${quizTitle} quiz! | WizQuiz`
-          const ogDescription = `I got ${resultName} in the ${quizTitle} quiz. What about you? Take the quiz at WizQuiz.`
-          const pathSegment = `${BASE_PATH}/quiz/${quizId}/result/${resultKey}`.replace(/^\/+/, '/')
-          const canonicalUrl = `${SITE_ORIGIN}${pathSegment}`
 
-          const resultMeta = [
-            '    <!-- Result embed meta -->',
-            `    <meta property="og:title" content="${escapeAttr(ogTitle)}" />`,
-            `    <meta property="og:description" content="${escapeAttr(ogDescription)}" />`,
-            `    <meta property="og:url" content="${escapeAttr(canonicalUrl)}" />`,
+          // Fallback embed at old path (no level) for backward compatibility
+          const legacyOgTitle = `I just completed the ${quizTitle} quiz! | WizQuiz`
+          const legacyOgDescription = `I got ${resultName} in the ${quizTitle} quiz. What about you? Take the quiz at WizQuiz.`
+          const legacyPathSegment = `${BASE_PATH}/quiz/${quizId}/result/${resultKey}`.replace(/^\/+/, '/')
+          const legacyCanonicalUrl = `${SITE_ORIGIN}${legacyPathSegment}`
+          const legacyMeta = [
+            '    <!-- Result embed meta (legacy, no level) -->',
+            `    <meta property="og:title" content="${escapeAttr(legacyOgTitle)}" />`,
+            `    <meta property="og:description" content="${escapeAttr(legacyOgDescription)}" />`,
+            `    <meta property="og:url" content="${escapeAttr(legacyCanonicalUrl)}" />`,
             '    <meta property="og:type" content="website" />',
             '    <meta name="twitter:card" content="summary" />',
-            `    <meta name="twitter:title" content="${escapeAttr(ogTitle)}" />`,
-            `    <meta name="twitter:description" content="${escapeAttr(ogDescription)}" />`,
+            `    <meta name="twitter:title" content="${escapeAttr(legacyOgTitle)}" />`,
+            `    <meta name="twitter:description" content="${escapeAttr(legacyOgDescription)}" />`,
           ].join('\n')
-
-          let resultHtml = indexHtml.replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(ogTitle)}</title>`)
-          resultHtml = resultHtml.replace(/\n\s*<meta name="description" content="[^"]*" \/>/g, '')
-          resultHtml = resultHtml.replace(/\n\s*<meta (property="og:[^>]+|name="twitter:[^>]+) \/>/g, '')
-          resultHtml = resultHtml
+          let legacyHtml = indexHtml.replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(legacyOgTitle)}</title>`)
+          legacyHtml = legacyHtml.replace(/\n\s*<meta name="description" content="[^"]*" \/>/g, '')
+          legacyHtml = legacyHtml.replace(/\n\s*<meta (property="og:[^>]+|name="twitter:[^>]+) \/>/g, '')
+          legacyHtml = legacyHtml
             .replace(/[\r\n]\s*<!-- Open Graph -->\s*/g, '\n')
             .replace(/[\r\n]\s*<!-- Twitter Card -->\s*/g, '\n')
-          resultHtml = resultHtml.replace('</head>', `${resultMeta}\n  </head>`)
+          legacyHtml = legacyHtml.replace('</head>', `${legacyMeta}\n  </head>`)
+          const legacyDir = join(outDir, 'quiz', quizId, 'result', resultKey)
+          mkdirSync(legacyDir, { recursive: true })
+          writeFileSync(join(legacyDir, 'index.html'), legacyHtml)
 
-          const resultDir = join(outDir, 'quiz', quizId, 'result', resultKey)
-          mkdirSync(resultDir, { recursive: true })
-          writeFileSync(join(resultDir, 'index.html'), resultHtml)
+          for (const level of QUIZ_LEVELS) {
+            const ogTitle = `I just completed the ${level} ${quizTitle} quiz! | WizQuiz`
+            const ogDescription = `I got ${resultName} in the ${level} ${quizTitle} quiz. What about you? Take the quiz at WizQuiz.`
+            const pathSegment = `${BASE_PATH}/quiz/${quizId}/result/${resultKey}/${level}`.replace(/^\/+/, '/')
+            const canonicalUrl = `${SITE_ORIGIN}${pathSegment}`
+
+            const resultMeta = [
+              '    <!-- Result embed meta -->',
+              `    <meta property="og:title" content="${escapeAttr(ogTitle)}" />`,
+              `    <meta property="og:description" content="${escapeAttr(ogDescription)}" />`,
+              `    <meta property="og:url" content="${escapeAttr(canonicalUrl)}" />`,
+              '    <meta property="og:type" content="website" />',
+              '    <meta name="twitter:card" content="summary" />',
+              `    <meta name="twitter:title" content="${escapeAttr(ogTitle)}" />`,
+              `    <meta name="twitter:description" content="${escapeAttr(ogDescription)}" />`,
+            ].join('\n')
+
+            let resultHtml = indexHtml.replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(ogTitle)}</title>`)
+            resultHtml = resultHtml.replace(/\n\s*<meta name="description" content="[^"]*" \/>/g, '')
+            resultHtml = resultHtml.replace(/\n\s*<meta (property="og:[^>]+|name="twitter:[^>]+) \/>/g, '')
+            resultHtml = resultHtml
+              .replace(/[\r\n]\s*<!-- Open Graph -->\s*/g, '\n')
+              .replace(/[\r\n]\s*<!-- Twitter Card -->\s*/g, '\n')
+            resultHtml = resultHtml.replace('</head>', `${resultMeta}\n  </head>`)
+
+            const resultDir = join(outDir, 'quiz', quizId, 'result', resultKey, level)
+            mkdirSync(resultDir, { recursive: true })
+            writeFileSync(join(resultDir, 'index.html'), resultHtml)
+          }
         }
       }
     },

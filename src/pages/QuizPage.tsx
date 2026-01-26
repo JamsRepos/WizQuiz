@@ -1,4 +1,4 @@
-import { useParams, useSearchParams } from 'react-router-dom';
+import { useParams, useSearchParams, useNavigate } from 'react-router-dom';
 import { useState, useEffect, useMemo } from 'react';
 import { Header } from '../components/layout/Header';
 import { Footer } from '../components/layout/Footer';
@@ -21,18 +21,24 @@ function decodeAnswersParam(param: string | null): number[] | undefined {
 }
 
 export function QuizPage() {
-  const { quizId, resultKey: resultKeyParam } = useParams<{
+  const navigate = useNavigate();
+  const { quizId, resultKey: resultKeyParam, level: levelPathParam } = useParams<{
     quizId: string;
     resultKey?: string;
+    level?: string;
   }>();
   const [searchParams, setSearchParams] = useSearchParams();
   const [quiz, setQuiz] = useState<Quiz | null>(null);
-  const levelParam = searchParams.get('level');
+  const levelQueryParam = searchParams.get('level');
   const resultQuery = searchParams.get('result');
   const resultParam = resultKeyParam ?? resultQuery;
   const answersParam = searchParams.get('answers');
   const level: QuizLevel | null =
-    levelParam === 'short' || levelParam === 'full' ? levelParam : null;
+    levelPathParam === 'short' || levelPathParam === 'full'
+      ? levelPathParam
+      : levelQueryParam === 'short' || levelQueryParam === 'full'
+        ? levelQueryParam
+        : null;
 
   const decodedAnswers = useMemo(() => decodeAnswersParam(answersParam), [answersParam]);
 
@@ -72,6 +78,19 @@ export function QuizPage() {
     }
     QUIZ_REGISTRY[quizId]().then((m) => setQuiz(m.default));
   }, [quizId]);
+
+  // When result is only in query (e.g. after completing short/full quiz), replace URL with
+  // canonical path so social embeds work (/quiz/:id/result/:key/:level gets level-specific og:meta).
+  useEffect(() => {
+    if (!quizId || !resultQuery || resultKeyParam || !quiz?.results?.[resultQuery]) return;
+    const levelForPath = levelQueryParam === 'short' || levelQueryParam === 'full' ? levelQueryParam : 'full';
+    const nextParams = new URLSearchParams(searchParams);
+    nextParams.delete('result');
+    nextParams.delete('level');
+    const query = nextParams.toString();
+    const path = `/quiz/${quizId}/result/${resultQuery}/${levelForPath}`;
+    navigate(`${path}${query ? `?${query}` : ''}`, { replace: true });
+  }, [quizId, resultQuery, resultKeyParam, levelQueryParam, quiz?.results, searchParams, navigate]);
 
   const handleLevelSelect = (l: QuizLevel) => {
     setSearchParams({ level: l });
