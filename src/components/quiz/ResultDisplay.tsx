@@ -51,12 +51,10 @@ export function ResultDisplay({
     const url = shareParams
       ? buildShareUrl(shareParams, withAnswers, withBreakdown)
       : window.location.href;
-    const title = `I got ${result.name} on ${quizTitle}!`;
-    const text = `I was sorted into ${result.name} on ${quizTitle}. Take the quiz and discover your house!`;
 
     try {
       if (navigator.share) {
-        await navigator.share({ title, text, url });
+        await navigator.share({ url });
       } else {
         await navigator.clipboard.writeText(url);
         setCopied(true);
@@ -82,11 +80,14 @@ export function ResultDisplay({
       transition={{ duration: 0.4 }}
       className="max-w-xl mx-auto space-y-6"
     >
+      <h2 className="sr-only">
+        Your {quizTitle} result: {result.name}
+      </h2>
       <div
         className="rounded-xl bg-castle-light/90 backdrop-blur border-2 p-6 shadow-xl text-center"
         style={{ borderColor: result.color }}
       >
-        <motion.h2
+        <motion.h3
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
@@ -94,7 +95,7 @@ export function ResultDisplay({
           style={{ color: result.color }}
         >
           {result.name}
-        </motion.h2>
+        </motion.h3>
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}

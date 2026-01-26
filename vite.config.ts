@@ -48,7 +48,7 @@ function generateResultEmbedPages() {
         for (const [resultKey, result] of Object.entries(results)) {
           if (!result?.name) continue
           const resultName = result.name
-          const ogTitle = `See my result — I got ${resultName}! | WizQuiz`
+          const ogTitle = `I just completed a ${quizTitle} Quiz! | WizQuiz`
           const ogDescription = `I got ${resultName} in the ${quizTitle} quiz. What about you? Take the quiz at WizQuiz.`
           const pathSegment = `${BASE_PATH}/quiz/${quizId}/result/${resultKey}`.replace(/^\/+/, '/')
           const canonicalUrl = `${SITE_ORIGIN}${pathSegment}`
