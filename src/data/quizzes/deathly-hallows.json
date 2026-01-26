@@ -1,0 +1,146 @@
+{
+  "id": "deathly-hallows",
+  "title": "Deathly Hallows",
+  "description": "Discover which Hallow you are drawn to—and what it reveals about how you meet the world",
+  "icon": "◇",
+  "showScoreBreakdown": true,
+  "questions": [
+    {
+      "id": "dh1",
+      "text": "You can have one: the power to never lose a duel, one more real conversation with someone who's gone, or the ability to disappear whenever you need. Which do you take?",
+      "answers": [
+        { "text": "The power to never lose a duel—I’d finally be able to protect what matters", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "One more conversation with someone who's gone—there’s always something left unsaid", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "The ability to disappear whenever I need—I could go on without being followed", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "The duel—so no one I love would ever have to fight alone", "points": { "elder_wand": 2, "resurrection_stone": 1, "cloak": 0 } }
+      ]
+    },
+    {
+      "id": "dh2",
+      "text": "After you have died, what would you most want people to do when they hear your name?",
+      "answers": [
+        { "text": "Remember that I was strong—that I never backed down when it mattered", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "Feel that they were loved—that I was there for them while I could be", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "Accept that I’m gone—and be glad I had a life that was mine to live", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "Realise that I was at peace with my choices—and didn't need to prove myself", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 2 } }
+      ]
+    },
+    {
+      "id": "dh3",
+      "text": "What would you find hardest to give up?",
+      "answers": [
+        { "text": "The chance to be undefeatable when it really counts", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "One more moment with someone I’ve lost", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "The power to never be found when I need to be alone", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "The chance to say the thing I never said", "points": { "elder_wand": 0, "resurrection_stone": 2, "cloak": 0 } }
+      ]
+    },
+    {
+      "id": "dh4",
+      "text": "In a crisis, you are most likely to reach for:",
+      "answers": [
+        { "text": "Recognition—the strength to face it and be seen", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "Reunion—the people who make it bearable", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "Refuge—a way out, or a place to hide until it passes", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "A way to make sure I don't lose—whatever the cost", "points": { "elder_wand": 2, "resurrection_stone": 0, "cloak": 0 } }
+      ]
+    },
+    {
+      "id": "dh5",
+      "text": "What would you most regret never having had?",
+      "answers": [
+        { "text": "The moment when I proved I could not be beaten", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "Enough time with someone I loved", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "A life lived on my own terms, away from prying eyes", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "The chance to bring someone back, even for a moment", "points": { "elder_wand": 0, "resurrection_stone": 2, "cloak": 0 } }
+      ]
+    },
+    {
+      "id": "dh6",
+      "text": "At the end of your life, you would rather:",
+      "answers": [
+        { "text": "Be remembered as the one who never lost when it mattered", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "Know that the people you loved felt you with them", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "Go quietly, having evaded what you needed to until you were ready", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "Have left nothing unfinished with the people who mattered", "points": { "elder_wand": 0, "resurrection_stone": 2, "cloak": 1 } }
+      ]
+    },
+    {
+      "id": "dh7",
+      "text": "You are offered a magical gift from a stranger. Which tempts you most?",
+      "answers": [
+        { "text": "A wand that always wins—so you could protect everyone you care about", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "A stone that lets you speak once more with someone who died", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "A cloak that hides you completely, and never loses its power", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "The wand—so no one could ever overpower you again", "points": { "elder_wand": 2, "resurrection_stone": 0, "cloak": 0 } }
+      ]
+    },
+    {
+      "id": "dh8",
+      "text": "What do you envy most in others?",
+      "answers": [
+        { "text": "Their ability to win—to never have to back down", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "The time they still have with people they’ve not yet lost", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "Their freedom to slip away when the world gets too much", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "That they can disappear without explanation", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 2 } }
+      ]
+    },
+    {
+      "id": "dh9",
+      "text": "When you imagine facing your own mortality, what comforts you most?",
+      "answers": [
+        { "text": "Knowing I never let myself be overcome—I fought to the last", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "Knowing I said what needed to be said to the people I love", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "Knowing I could go when I was ready, like greeting an old friend", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "That I didn't run—that I stayed visible to the end", "points": { "elder_wand": 2, "resurrection_stone": 0, "cloak": 0 } }
+      ]
+    },
+    {
+      "id": "dh10",
+      "text": "You have one wish that will be granted. What do you ask for?",
+      "answers": [
+        { "text": "To never lose when the stakes are highest", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "One more hour with someone who’s gone", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "To be able to disappear whenever I need, and never be found", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "To hear one person's voice again—just once", "points": { "elder_wand": 0, "resurrection_stone": 2, "cloak": 0 } }
+      ]
+    },
+    {
+      "id": "dh11",
+      "text": "What would you most hate people to be left thinking about you?",
+      "answers": [
+        { "text": "That I was weak—that I could have won and didn’t", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "That they never got to say goodbye—or that I didn’t", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "That I was never truly free—that I was always trapped in the open", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "That I gave up when I could have kept fighting", "points": { "elder_wand": 2, "resurrection_stone": 0, "cloak": 0 } }
+      ]
+    },
+    {
+      "id": "dh12",
+      "text": "In the Tale of the Three Brothers, which brother do you understand best?",
+      "answers": [
+        { "text": "The first—who wanted a wand that would always win", "points": { "elder_wand": 3, "resurrection_stone": 0, "cloak": 0 } },
+        { "text": "The second—who wanted to recall someone from the grave", "points": { "elder_wand": 0, "resurrection_stone": 3, "cloak": 0 } },
+        { "text": "The third—who asked only to go on without being followed", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 3 } },
+        { "text": "The third—who knew better than to trust Death with more", "points": { "elder_wand": 0, "resurrection_stone": 0, "cloak": 2 } }
+      ]
+    }
+  ],
+  "results": {
+    "elder_wand": {
+      "name": "The Elder Wand",
+      "description": "You are drawn to the first brother’s choice: a wand more powerful than any in existence, that must always win duels for its owner. Like those who seek the Elder Wand, you are drawn to mastery, to the respect that comes from being undefeatable when it matters—and you understand that such power has a cost. The tale warns that the wand’s keepers have rarely met peaceful ends; you are the kind of person who is willing to face that danger for the chance to never have to back down.",
+      "color": "#4a4a4a"
+    },
+    "resurrection_stone": {
+      "name": "The Resurrection Stone",
+      "description": "You are drawn to the second brother’s choice: a stone that could recall the dead. In the story, the woman he brought back was a pale shadow of herself—the dead do not belong in the living world—and in the end he chose to join her. Your heart’s desire leans toward love and loss: one more moment, one more conversation, one more chance to be with someone who’s gone. You understand that some things cannot be restored, but the urge to bridge that gap is part of who you are.",
+      "color": "#7a8a9a"
+    },
+    "cloak": {
+      "name": "The Invisibility Cloak",
+      "description": "You are drawn to the third brother’s choice: a cloak that would hide him from Death until he was ready to go. Unlike other invisibility cloaks, this one endures eternally and never loses its power. Like its first keeper, you value refuge over conquest—the ability to disappear when you need to, to go on without being followed, and in time to greet what comes as an old friend. Of the three brothers, only he met a peaceful end; your instinct is for wisdom rather than power or return.",
+      "color": "#6b7b6b"
+    }
+  }
+}
