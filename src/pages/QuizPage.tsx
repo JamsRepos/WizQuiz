@@ -21,11 +21,15 @@ function decodeAnswersParam(param: string | null): number[] | undefined {
 }
 
 export function QuizPage() {
-  const { quizId } = useParams<{ quizId: string }>();
+  const { quizId, resultKey: resultKeyParam } = useParams<{
+    quizId: string;
+    resultKey?: string;
+  }>();
   const [searchParams, setSearchParams] = useSearchParams();
   const [quiz, setQuiz] = useState<Quiz | null>(null);
   const levelParam = searchParams.get('level');
-  const resultParam = searchParams.get('result');
+  const resultQuery = searchParams.get('result');
+  const resultParam = resultKeyParam ?? resultQuery;
   const answersParam = searchParams.get('answers');
   const level: QuizLevel | null =
     levelParam === 'short' || levelParam === 'full' ? levelParam : null;

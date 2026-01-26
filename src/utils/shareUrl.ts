@@ -42,5 +42,10 @@ export function buildShareUrl(
     shareParams.answerIndices,
     includeBreakdown
   );
-  return `${window.location.origin}${window.location.pathname}?${params.toString()}`;
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '') || '';
+  const path = `${base}/quiz/${shareParams.quizId}/result/${shareParams.resultKey}`;
+  params.delete('result');
+  const query = params.toString();
+  const origin = window.location.origin;
+  return query ? `${origin}${path}?${query}` : `${origin}${path}`;
 }

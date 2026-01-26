@@ -9,6 +9,7 @@ export default function App() {
     <BrowserRouter basename={basename}>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/quiz/:quizId/result/:resultKey" element={<QuizPage />} />
         <Route path="/quiz/:quizId" element={<QuizPage />} />
       </Routes>
     </BrowserRouter>
