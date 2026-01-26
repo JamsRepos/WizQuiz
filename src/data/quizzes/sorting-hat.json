@@ -8,10 +8,10 @@
       "id": "q1",
       "text": "What quality do you value most in yourself?",
       "answers": [
-        { "text": "Bravery and courage", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
-        { "text": "Intelligence and wisdom", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
+        { "text": "Bravery and courage", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
+        { "text": "Intelligence and wisdom", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 1 } },
         { "text": "Loyalty and fairness", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
-        { "text": "Ambition and resourcefulness", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "Ambition and resourcefulness", "points": { "gryffindor": 1, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
       ]
     },
     {
@@ -38,10 +38,10 @@
       "id": "q4",
       "text": "Which would you rather be known for?",
       "answers": [
-        { "text": "Being fearless", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
+        { "text": "Being fearless", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
         { "text": "Being the smartest in the room", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 1 } },
         { "text": "Being the most dependable friend", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
-        { "text": "Being the most successful", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "Being the most successful", "points": { "gryffindor": 1, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
       ]
     },
     {
@@ -71,7 +71,7 @@
         { "text": "Cowardice", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Dishonesty", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Ignorance", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
-        { "text": "Weakness", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "Weakness", "points": { "gryffindor": 1, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
       ]
     },
     {
@@ -81,7 +81,7 @@
         { "text": "Take the lead and make bold decisions", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 1 } },
         { "text": "Make sure everyone is included and happy", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Research and plan the best approach", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
-        { "text": "Ensure your contributions get recognized", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "Ensure your contributions get recognized", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 1, "slytherin": 3 } }
       ]
     },
     {
@@ -101,7 +101,7 @@
         { "text": "Adventure and trying something risky", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Spending time with friends and family", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Learning something new or reading", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
-        { "text": "Working toward a personal goal", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "Working toward a personal goal", "points": { "gryffindor": 1, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
       ]
     },
     {
@@ -111,7 +111,7 @@
         { "text": "A warrior or revolutionary", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "A humanitarian or peacemaker", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "A philosopher or scientist", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
-        { "text": "A ruler or strategist", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "A ruler or strategist", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 1, "slytherin": 3 } }
       ]
     },
     {
@@ -131,7 +131,7 @@
         { "text": "Courage", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Kindness", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Wisdom", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
-        { "text": "Determination", "points": { "gryffindor": 1, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "Determination", "points": { "gryffindor": 1, "hufflepuff": 1, "ravenclaw": 0, "slytherin": 3 } }
       ]
     },
     {
@@ -151,7 +151,7 @@
         { "text": "A lion or eagle", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "A badger or dog", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "An owl or cat", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
-        { "text": "A serpent or fox", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "A serpent or fox", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 1, "slytherin": 3 } }
       ]
     },
     {
@@ -321,7 +321,7 @@
         { "text": "Seek out something risky or intense", "points": { "gryffindor": 3, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Reach out to someone", "points": { "gryffindor": 0, "hufflepuff": 3, "ravenclaw": 0, "slytherin": 0 } },
         { "text": "Dive into a puzzle, idea, or something that makes you think", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 3, "slytherin": 0 } },
-        { "text": "Plan the next step toward a goal", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 0, "slytherin": 3 } }
+        { "text": "Plan the next step toward a goal", "points": { "gryffindor": 0, "hufflepuff": 0, "ravenclaw": 1, "slytherin": 3 } }
       ]
     },
     {

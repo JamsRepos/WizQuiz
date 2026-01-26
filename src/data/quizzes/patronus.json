@@ -59,7 +59,7 @@
       "text": "What kind of weather feels most like you?",
       "answers": [
         { "text": "Clear dawn; calm and watchful", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
-        { "text": "Sunny and breezy; playful and bright", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Sunny and breezy; playful and bright", "points": { "stag": 0, "otter": 3, "hare": 1, "phoenix": 0, "wolf": 0 } },
         { "text": "Wind and open sky; freedom and movement", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
         { "text": "Storm breaking; power and renewal", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
         { "text": "Winter night; sharp, alert, pack-close", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
@@ -102,10 +102,10 @@
       "id": "p9",
       "text": "In a conflict, you are most likely to:",
       "answers": [
-        { "text": "Step in to protect the vulnerable side", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
+        { "text": "Step in to protect the vulnerable side", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 1 } },
         { "text": "Try to defuse it with humour or a fresh angle", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
         { "text": "Step back and only engage if you must", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
-        { "text": "Face it head-on and come out the other side", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
+        { "text": "Face it head-on and come out the other side", "points": { "stag": 1, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
         { "text": "Side with your people and stand firm", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
       ]
     },
@@ -236,7 +236,7 @@
       "answers": [
         { "text": "Early autumn; calm, watchful, harvest and home", "points": { "stag": 3, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 0 } },
         { "text": "Summer; long days, warmth, play", "points": { "stag": 0, "otter": 3, "hare": 0, "phoenix": 0, "wolf": 0 } },
-        { "text": "Spring; first warmth, everything moving again", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 0, "wolf": 0 } },
+        { "text": "Spring; first warmth, everything moving again", "points": { "stag": 0, "otter": 0, "hare": 3, "phoenix": 1, "wolf": 0 } },
         { "text": "After the storm; clear sky, renewal", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 3, "wolf": 0 } },
         { "text": "Deep winter; sharp air, the people who stay", "points": { "stag": 0, "otter": 0, "hare": 0, "phoenix": 0, "wolf": 3 } }
       ]

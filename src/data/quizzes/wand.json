@@ -8,11 +8,11 @@
       "id": "w1",
       "text": "When you pick up a new tool or instrument, you first:",
       "answers": [
-        { "text": "Ask what it's for and how to use it responsibly", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Ask what it's for and how to use it responsibly", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 1, "scepter": 0 } },
         { "text": "Try it at full strength to see what it can do", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
-        { "text": "Study how it works before you use it", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Study how it works before you use it", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 1 } },
         { "text": "Follow your instinct; you learn by doing", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "Make sure you're the one in control of it", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "Make sure you're the one in control of it", "points": { "guardian": 0, "flame": 0, "elder_mind": 1, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -37,11 +37,11 @@
       "id": "w3",
       "text": "In a duel of wits or words, you rely on:",
       "answers": [
-        { "text": "Keeping a clear head to protect what matters", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
-        { "text": "Charisma and the power of your presence", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Keeping a clear head to protect what matters", "points": { "guardian": 3, "flame": 0, "elder_mind": 1, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Charisma and the power of your presence", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
         { "text": "Logic, evidence, and the right argument", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
         { "text": "Reading the room and going with your gut", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "Making sure you have the upper hand", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "Making sure you have the upper hand", "points": { "guardian": 0, "flame": 1, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -66,11 +66,11 @@
       "id": "w5",
       "text": "Your wand chooses you. What do you hope it sensed in you?",
       "answers": [
-        { "text": "A desire to guard and defend", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
-        { "text": "Fire; the will to burn bright", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "A desire to guard and defend", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 1, "scepter": 0 } },
+        { "text": "Fire; the will to burn bright", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
         { "text": "Curiosity and the drive to understand", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
         { "text": "Instinct and a wild, honest heart", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "The will to lead and be heard", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "The will to lead and be heard", "points": { "guardian": 0, "flame": 1, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -81,7 +81,7 @@
         { "text": "Meet them with equal intensity; you don't back down", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
         { "text": "Present your reasoning and evidence", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
         { "text": "Feel it out; sometimes the best response is to shift", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "Establish that you're not to be underestimated", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "Establish that you're not to be underestimated", "points": { "guardian": 0, "flame": 1, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -89,10 +89,10 @@
       "text": "Which magical core would you want your wand to have?",
       "answers": [
         { "text": "Unicorn hair — loyal and steadfast", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
-        { "text": "Phoenix feather — powerful and unpredictable", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Phoenix feather — powerful and unpredictable", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 1, "scepter": 0 } },
         { "text": "Dragon heartstring — precise and demanding", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 1 } },
         { "text": "Something rare from nature — wild and intuitive", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "Dragon heartstring — for raw power", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "Dragon heartstring — for raw power", "points": { "guardian": 0, "flame": 1, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -100,10 +100,10 @@
       "text": "Your ideal wand length says something about you. Do you prefer:",
       "answers": [
         { "text": "Medium; balanced for defence and stability", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
-        { "text": "Long; you want presence and reach", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Long; you want presence and reach", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
         { "text": "Precise; the right length for control and accuracy", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
         { "text": "Whatever feels right in the hand", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "Long; to command attention", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "Long; to command attention", "points": { "guardian": 0, "flame": 1, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -111,10 +111,10 @@
       "text": "When casting a difficult spell, you focus on:",
       "answers": [
         { "text": "The intention to protect or preserve", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
-        { "text": "Channeling your full will into the spell", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Channeling your full will into the spell", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
         { "text": "The exact pronunciation and wand movement", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
         { "text": "Letting the magic flow through you naturally", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "Imposing your control over the outcome", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "Imposing your control over the outcome", "points": { "guardian": 0, "flame": 0, "elder_mind": 1, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -122,10 +122,10 @@
       "text": "What do you want your wand to be known for?",
       "answers": [
         { "text": "Dependability in the darkest moments", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
-        { "text": "Spectacular, memorable magic", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Spectacular, memorable magic", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
         { "text": "Precision and subtle, powerful control", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
         { "text": "Surprising people; it has a mind of its own", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "Striking fear or respect in those who see it", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "Striking fear or respect in those who see it", "points": { "guardian": 0, "flame": 1, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -133,10 +133,10 @@
       "text": "You've just won a wand. How do you treat it?",
       "answers": [
         { "text": "As a trust; you'll use it only for what's right", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
-        { "text": "As an extension of your will; you push it to its limits", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "As an extension of your will; you push it to its limits", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
         { "text": "As a tool to be studied and mastered", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
         { "text": "As a partner; you listen to what it wants", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "As a symbol of your power; you wear it proudly", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "As a symbol of your power; you wear it proudly", "points": { "guardian": 0, "flame": 1, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
@@ -144,10 +144,10 @@
       "text": "In a crisis, your magic would naturally tend toward:",
       "answers": [
         { "text": "Shields, healing, and keeping people safe", "points": { "guardian": 3, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
-        { "text": "Blazing light; you fight fire with fire", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 0 } },
+        { "text": "Blazing light; you fight fire with fire", "points": { "guardian": 0, "flame": 3, "elder_mind": 0, "wild_heart": 0, "scepter": 1 } },
         { "text": "The spell that turns the tide with one precise move", "points": { "guardian": 0, "flame": 0, "elder_mind": 3, "wild_heart": 0, "scepter": 0 } },
         { "text": "Whatever comes to you in the moment; you improvise", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 3, "scepter": 0 } },
-        { "text": "Overwhelming force; end the threat now", "points": { "guardian": 0, "flame": 0, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
+        { "text": "Overwhelming force; end the threat now", "points": { "guardian": 0, "flame": 1, "elder_mind": 0, "wild_heart": 0, "scepter": 3 } }
       ]
     },
     {
