@@ -1,7 +1,7 @@
 {
   "id": "wand",
-  "title": "Wand Quiz",
-  "description": "Discover the wand that would choose you",
+  "title": "The Wand Chooses",
+  "description": "At Ollivander's, the wand chooses the wizard. Which wand would choose you?",
   "icon": "🪄",
   "questions": [
     {

@@ -1,7 +1,7 @@
 {
   "id": "ministry",
   "title": "Ministry of Magic Department",
-  "description": "Discover which Ministry department you would work in",
+  "description": "From Magical Law to Magical Creatures—which Ministry department would you call home?",
   "icon": "🏛️",
   "showScoreBreakdown": true,
   "questions": [

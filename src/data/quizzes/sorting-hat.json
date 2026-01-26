@@ -1,7 +1,7 @@
 {
   "id": "sorting-hat",
-  "title": "Sorting Hat Quiz",
-  "description": "Discover which Hogwarts house you belong to",
+  "title": "Sorting Hat",
+  "description": "The Sorting Hat sees into your heart. Which of the four houses would it choose for you?",
   "icon": "🎩",
   "showScoreBreakdown": true,
   "questions": [
