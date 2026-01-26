@@ -38,7 +38,12 @@ function generateResultEmbedPages() {
 
       for (const file of jsonFiles) {
         const raw = readFileSync(join(quizzesDir, file), 'utf-8')
-        let quiz: { id: string; title: string; results: Record<string, { name: string }> }
+        let quiz: {
+          id: string
+          title: string
+          description?: string
+          results: Record<string, { name: string }>
+        }
         try {
           quiz = JSON.parse(raw)
         } catch {
@@ -46,6 +51,38 @@ function generateResultEmbedPages() {
         }
         const { id: quizId, title: quizTitle, results } = quiz
         if (!quizId || !quizTitle || !results || typeof results !== 'object') continue
+
+        // Quiz index page (level choice / questionnaire) – for crawlers opening /quiz/:id or /quiz/:id?level=short
+        const quizOgTitle = `${quizTitle} Quiz | WizQuiz`
+        const quizOgDescription =
+          typeof quiz.description === 'string' && quiz.description
+            ? quiz.description
+            : `Take the ${quizTitle} quiz at WizQuiz.`
+        const quizPathSegment = `${BASE_PATH}/quiz/${quizId}`.replace(/^\/+/, '/')
+        const quizCanonicalUrl = `${SITE_ORIGIN}${quizPathSegment}`
+        const quizMeta = [
+          '    <!-- Quiz page embed meta -->',
+          `    <meta property="og:title" content="${escapeAttr(quizOgTitle)}" />`,
+          `    <meta property="og:description" content="${escapeAttr(quizOgDescription)}" />`,
+          `    <meta property="og:url" content="${escapeAttr(quizCanonicalUrl)}" />`,
+          '    <meta property="og:type" content="website" />',
+          '    <meta name="twitter:card" content="summary" />',
+          `    <meta name="twitter:title" content="${escapeAttr(quizOgTitle)}" />`,
+          `    <meta name="twitter:description" content="${escapeAttr(quizOgDescription)}" />`,
+        ].join('\n')
+        let quizIndexHtml = indexHtml.replace(
+          /<title>[^<]*<\/title>/,
+          `<title>${escapeHtml(quizOgTitle)}</title>`
+        )
+        quizIndexHtml = quizIndexHtml.replace(/\n\s*<meta name="description" content="[^"]*" \/>/g, '')
+        quizIndexHtml = quizIndexHtml.replace(/\n\s*<meta (property="og:[^>]+|name="twitter:[^>]+) \/>/g, '')
+        quizIndexHtml = quizIndexHtml
+          .replace(/[\r\n]\s*<!-- Open Graph -->\s*/g, '\n')
+          .replace(/[\r\n]\s*<!-- Twitter Card -->\s*/g, '\n')
+        quizIndexHtml = quizIndexHtml.replace('</head>', `${quizMeta}\n  </head>`)
+        const quizIndexDir = join(outDir, 'quiz', quizId)
+        mkdirSync(quizIndexDir, { recursive: true })
+        writeFileSync(join(quizIndexDir, 'index.html'), quizIndexHtml)
 
         for (const [resultKey, result] of Object.entries(results)) {
           if (!result?.name) continue

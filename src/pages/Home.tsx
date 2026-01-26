@@ -4,9 +4,16 @@ import { Footer } from '../components/layout/Footer';
 import { PageContainer } from '../components/layout/PageContainer';
 import { QuizCard } from '../components/home/QuizCard';
 import { getQuizIds, QUIZ_REGISTRY } from '../data/quizzes';
+import { usePageMeta, PAGE_META_DEFAULTS } from '../hooks/usePageMeta';
 import type { Quiz } from '../data/types';
 
 export function Home() {
+  usePageMeta({
+    title: PAGE_META_DEFAULTS.title,
+    description: PAGE_META_DEFAULTS.description,
+    url: PAGE_META_DEFAULTS.url,
+  });
+
   const [quizzes, setQuizzes] = useState<Quiz[]>([]);
 
   useEffect(() => {

@@ -11,6 +11,7 @@ import {
   selectQuestions,
   shouldShowScoreBreakdown,
 } from '../data/quizEngine';
+import { usePageMeta, PAGE_META_DEFAULTS } from '../hooks/usePageMeta';
 import type { Quiz, QuizLevel } from '../data/types';
 
 function decodeAnswersParam(param: string | null): number[] | undefined {
@@ -126,6 +127,29 @@ export function QuizPage() {
       setShowShareOnResult(true);
     }
   }, [showStandaloneResult]);
+
+  const pageMeta = useMemo(() => {
+    if (!quiz) {
+      return {
+        title: PAGE_META_DEFAULTS.title,
+        description: PAGE_META_DEFAULTS.description,
+        url: PAGE_META_DEFAULTS.url,
+      };
+    }
+    if (showStandaloneResult && resultParam && quiz.results[resultParam]) {
+      const resultName = quiz.results[resultParam].name;
+      const levelLabel = level ?? 'short';
+      return {
+        title: `I just completed the ${levelLabel} ${quiz.title} quiz! | WizQuiz`,
+        description: `I got ${resultName} in the ${levelLabel} ${quiz.title} quiz. What about you? Take the quiz at WizQuiz.`,
+      };
+    }
+    return {
+      title: `${quiz.title} Quiz | WizQuiz`,
+      description: quiz.description,
+    };
+  }, [quiz, showStandaloneResult, resultParam, level]);
+  usePageMeta(pageMeta);
 
   return (
     <PageContainer>
