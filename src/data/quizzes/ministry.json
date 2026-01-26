@@ -1,0 +1,246 @@
+{
+  "id": "ministry",
+  "title": "Ministry of Magic Department",
+  "description": "Discover which Ministry department you would work in",
+  "icon": "🏛️",
+  "showScoreBreakdown": true,
+  "questions": [
+    {
+      "id": "m1",
+      "text": "A spell goes wrong in a crowded place. Who do you think about first?",
+      "answers": [
+        { "text": "The witnesses—making sure no one talks and the story stays contained", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 1, "mysteries": 0 } },
+        { "text": "The victims—who was hurt and whether anyone needs justice", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 1, "games_sports": 0, "creatures": 1, "international": 0, "mysteries": 0 } },
+        { "text": "The flow—how to get people out and keep things moving", "points": { "law_enforcement": 0, "transportation": 3, "accidents": 1, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "The cause—what really happened and what we still don’t know", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m2",
+      "text": "You have one day to leave a real mark at the Ministry. You:",
+      "answers": [
+        { "text": "Make one bold intervention—right a wrong everyone has ignored", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Fix something broken—clean up a mess or repair a system that’s failing", "points": { "law_enforcement": 0, "transportation": 1, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Bring two sides together—broker a dialogue that seemed impossible", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 3, "mysteries": 0 } },
+        { "text": "Follow a question no one can answer yet—and get one step closer", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m3",
+      "text": "What would you find hardest to sacrifice for the greater good?",
+      "answers": [
+        { "text": "Justice for one person—I wouldn’t trade an innocent for the many", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 1, "international": 0, "mysteries": 0 } },
+        { "text": "A secret that could help many—some knowledge has to stay protected", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 1, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } },
+        { "text": "My reputation—if speaking up for someone means being sidelined", "points": { "law_enforcement": 1, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 3, "international": 0, "mysteries": 0 } },
+        { "text": "The thrill of winning fairly—I’d rather lose than bend the spirit of the game", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 3, "creatures": 0, "international": 0, "mysteries": 0 } }
+      ]
+    },
+    {
+      "id": "m4",
+      "text": "The mentor you’d actually choose at the Ministry would be someone who:",
+      "answers": [
+        { "text": "Has been through the fire—battle-tested and not afraid to push you", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 1, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Stays calm in chaos—fixes one thing at a time and never panics", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Knows how to bring people together—diplomat, bridge-builder", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 3, "mysteries": 0 } },
+        { "text": "Studies what no one can explain—and is comfortable with uncertainty", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m5",
+      "text": "You realise a longstanding rule is unjust. You:",
+      "answers": [
+        { "text": "Enforce it while pushing to change it—order first, then reform", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Find a loophole or workaround to help those affected, quietly", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 2, "international": 0, "mysteries": 0 } },
+        { "text": "Take it to a higher level—treaties, international norms, the big picture", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 3, "mysteries": 0 } },
+        { "text": "Question whether any rule can capture the full truth", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m6",
+      "text": "Two communities are at war over a resource. Your first instinct is to:",
+      "answers": [
+        { "text": "Mediate—get both sides in a room and find common ground", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 3, "mysteries": 0 } },
+        { "text": "Enforce the law—determine rights and hold the line", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Protect the creatures or beings caught in the middle", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 3, "international": 1, "mysteries": 0 } },
+        { "text": "Study why it keeps happening—patterns, causes, what we’re missing", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m7",
+      "text": "What do you guard most carefully?",
+      "answers": [
+        { "text": "The rule of law—that everyone is treated fairly by the same standards", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 1, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "People’s safety when chaos strikes—containment, discretion, no panic", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "That everyone and everything can get where they need to go", "points": { "law_enforcement": 0, "transportation": 3, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "A question that has to stay open—some mysteries aren’t meant to be closed", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m8",
+      "text": "Under long-running stress, you usually:",
+      "answers": [
+        { "text": "Dig in and fight harder", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 1, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Fix one thing at a time and keep the rest from spiralling", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Keep everyone and everything moving—systems, routes, flow", "points": { "law_enforcement": 0, "transportation": 3, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Withdraw to think—I need space to see the pattern", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m9",
+      "text": "A colleague breaks a minor rule for a good reason. You:",
+      "answers": [
+        { "text": "Report it—rules exist for a reason and I’m not the one who gets to bend them", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Help cover and repair—outcome matters more than process when no one’s hurt", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 1, "mysteries": 0 } },
+        { "text": "Care only if it affects the game—fair play is what I care about", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 3, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Weigh the deeper principle—what kind of exception would this create?", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 1, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m10",
+      "text": "You’re most likely to look back and regret:",
+      "answers": [
+        { "text": "A moment when I didn’t act—when I could have stood up and didn’t", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Hurting someone in the chaos—a mess I didn’t clean up well enough", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "A creature or being I didn’t speak up for", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 3, "international": 0, "mysteries": 0 } },
+        { "text": "A question I stopped asking because it was too hard", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m11",
+      "text": "When someone disagrees with you strongly, you:",
+      "answers": [
+        { "text": "Stand your ground and argue your point", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 1, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Keep things calm and contained—don’t let it spiral", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Get things moving—agree on the next step and revisit the rest later", "points": { "law_enforcement": 0, "transportation": 3, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Consider their perspective deeply—there’s usually something to learn", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 2, "international": 3, "mysteries": 0 } }
+      ]
+    },
+    {
+      "id": "m12",
+      "text": "Your ideal weekend involves:",
+      "answers": [
+        { "text": "Righting a wrong or standing up for someone", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Fixing broken things or organising chaos at home", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Travelling or making sure everyone gets where they need to go", "points": { "law_enforcement": 0, "transportation": 3, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Sport, animals, or learning about other cultures—something alive and full of spirit", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 2, "creatures": 2, "international": 2, "mysteries": 0 } }
+      ]
+    },
+    {
+      "id": "m13",
+      "text": "What would you rather be known for?",
+      "answers": [
+        { "text": "Fairness and courage—doing what’s right even when it’s hard", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 1, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Keeping crises from spiralling—calm, discretion, cleanup", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Making sure everyone can get where they need to go", "points": { "law_enforcement": 0, "transportation": 3, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Giving a voice to the voiceless, building peace, or asking the unanswerable", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 1, "international": 1, "mysteries": 2 } }
+      ]
+    },
+    {
+      "id": "m14",
+      "text": "You find it harder to trust people who:",
+      "answers": [
+        { "text": "Break rules when it suits them—even small breaches erode order", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 1, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Panic when things go wrong—chaos needs steady hands", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Don’t care about creatures or beings that can’t speak for themselves", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 3, "international": 0, "mysteries": 0 } },
+        { "text": "Need every question answered—some things have to stay open", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m15",
+      "text": "When you’re bored, you’re most likely to:",
+      "answers": [
+        { "text": "Seek out a cause or someone who needs an advocate", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Tidy, fix, or organise something", "points": { "law_enforcement": 0, "transportation": 1, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Plan a trip or figure out how to get from A to B better", "points": { "law_enforcement": 0, "transportation": 3, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Dive into a puzzle or a question that has no clear answer", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m16",
+      "text": "Your biggest fear about failing at something that really matters is that …",
+      "answers": [
+        { "text": "… I’ll have let injustice go unchallenged", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "… the mess will spread and hurt people I could have protected", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "… a creature or a community will suffer because I didn’t speak up", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 3, "international": 0, "mysteries": 0 } },
+        { "text": "… I’ll have closed a door that should have stayed open", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m17",
+      "text": "You have to give someone difficult feedback that might hurt them. What’s hardest?",
+      "answers": [
+        { "text": "Being direct instead of softening it so much it loses meaning", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 1, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Knowing the fallout could spiral if I get the tone wrong", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Making sure it’s fair and accurate, not just my view", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 2, "creatures": 0, "international": 1, "mysteries": 0 } },
+        { "text": "Accepting that some things can’t be fully justified—only felt", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 1, "international": 0, "mysteries": 3 } }
+      ]
+    },
+    {
+      "id": "m18",
+      "text": "Your dream Ministry assignment would be:",
+      "answers": [
+        { "text": "Leading a high-stakes investigation that everyone’s watching", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Designing a new Floo corridor or running the drill for when catastrophe strikes", "points": { "law_enforcement": 0, "transportation": 2, "accidents": 2, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Refereeing a World Cup final or brokering a treaty between hostile Ministries", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 2, "creatures": 0, "international": 2, "mysteries": 0 } },
+        { "text": "Managing a sanctuary for endangered beings or a decades-long project into the unexplained", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 2, "international": 0, "mysteries": 2 } }
+      ]
+    },
+    {
+      "id": "m19",
+      "text": "Someone you respect at the Ministry does something you disagree with. What’s hardest?",
+      "answers": [
+        { "text": "Confronting them—I’d rather not, but someone has to hold the line", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Containing the fallout so it doesn’t spread and hurt others", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Calling it out if it affects the game or the process—fair play matters", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 3, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Speaking up for whoever was affected, or sitting with not knowing who was right", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 2, "international": 0, "mysteries": 2 } }
+      ]
+    },
+    {
+      "id": "m20",
+      "text": "When you leave the Ministry, you’d want to be remembered as someone who:",
+      "answers": [
+        { "text": "Never let a wrong go unchallenged, no matter how powerful the wrongdoer", "points": { "law_enforcement": 3, "transportation": 0, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Kept the worst from ever spiralling—calm in the storm, discreet when it mattered", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 3, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Made sure the network always held—people and things got where they needed to go", "points": { "law_enforcement": 0, "transportation": 3, "accidents": 0, "games_sports": 0, "creatures": 0, "international": 0, "mysteries": 0 } },
+        { "text": "Made the game fair, gave creatures a voice, built bridges, or asked a question that changed the world", "points": { "law_enforcement": 0, "transportation": 0, "accidents": 0, "games_sports": 1, "creatures": 1, "international": 1, "mysteries": 1 } }
+      ]
+    }
+  ],
+  "results": {
+    "law_enforcement": {
+      "name": "Department of Magical Law Enforcement",
+      "description": "You belong where justice and order meet. The Department of Magical Law Enforcement keeps the wizarding world safe through courage, evidence, and an unwavering commitment to what’s right. From the Auror Office to the Improper Use of Magic Office, you’re the kind of person who stands up when it matters and holds the line.",
+      "color": "#8B2942"
+    },
+    "transportation": {
+      "name": "Department of Magical Transportation",
+      "description": "You thrive on movement and connection. Portkeys, Floo networks, Apparition tests, and enchanted vehicles are the lifeblood of the wizarding world—and you’re the kind of person who makes sure everyone and everything gets where they need to go. Practical, systematic, and indispensable.",
+      "color": "#4a6fa5"
+    },
+    "accidents": {
+      "name": "Department of Magical Accidents and Catastrophes",
+      "description": "When spells go wrong and the Statute of Secrecy is at risk, you’re the one who stays calm. The Department of Magical Accidents and Catastrophes cleans up magical messes and keeps Muggles none the wiser. You’re a problem-solver under pressure and a guardian of discretion.",
+      "color": "#c4772f"
+    },
+    "games_sports": {
+      "name": "Department of Magical Games and Sports",
+      "description": "You believe in fair play, spectacle, and the spirit of the game. The Department of Magical Games and Sports oversees Quidditch, sets the rules, and brings the wizarding world together for tournaments that remind everyone why competition and teamwork matter. You’re where the thrill meets the rules.",
+      "color": "#c9a227"
+    },
+    "creatures": {
+      "name": "Department for the Regulation and Control of Magical Creatures",
+      "description": "You care deeply about the beings and beasts that share the wizarding world. From the Beast Division to the Being Division, this department ensures that magical creatures are understood, protected, and treated with respect. You’re the voice for those who can’t always speak for themselves.",
+      "color": "#3d8b5a"
+    },
+    "international": {
+      "name": "Department of International Magical Co-operation",
+      "description": "You see the big picture and the bridges between nations. The Department of International Magical Co-operation handles relations with other magical governments, treaties, and the delicate work of keeping the global wizarding community aligned. You’re a diplomat, a listener, and a builder of peace.",
+      "color": "#2e5090"
+    },
+    "mysteries": {
+      "name": "Department of Mysteries",
+      "description": "You’re drawn to what can’t be fully explained. The Department of Mysteries holds the wizarding world’s most classified research—prophecies, the nature of time, love, and death. You’re comfortable with uncertainty and with asking questions that may never have a final answer.",
+      "color": "#4b3d7a"
+    }
+  }
+}
