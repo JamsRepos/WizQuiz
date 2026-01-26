@@ -71,7 +71,7 @@ export function QuizContainer({
   }
 
   if (!level) {
-    return <LevelSelector quizTitle={quiz.title} onSelect={onLevelSelect} />;
+    return <LevelSelector quizTitle={quiz.title} totalQuestions={quiz.questions.length} onSelect={onLevelSelect} />;
   }
 
   if (isComplete && resultKey && quiz.results[resultKey]) {

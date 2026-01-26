@@ -5,23 +5,28 @@ import type { QuizLevel } from '../../data/types';
 
 interface LevelSelectorProps {
   quizTitle: string;
+  totalQuestions: number;
   onSelect: (level: QuizLevel) => void;
 }
 
-const levels: { level: QuizLevel; label: string; description: string }[] = [
-  {
-    level: 'short',
-    label: 'Quick Quiz',
-    description: '10 questions — get your result in a couple of minutes.',
-  },
-  {
-    level: 'full',
-    label: 'Full Quiz',
-    description: 'All questions — the most accurate sorting.',
-  },
-];
+function getLevels(totalQuestions: number): { level: QuizLevel; label: string; description: string }[] {
+  const shortCount = Math.max(1, Math.ceil(totalQuestions / 2));
+  return [
+    {
+      level: 'short',
+      label: 'Quick Quiz',
+      description: `${shortCount} questions — a quicker path to your result.`,
+    },
+    {
+      level: 'full',
+      label: 'Full Quiz',
+      description: `All ${totalQuestions} questions — the most accurate result.`,
+    },
+  ];
+}
 
-export function LevelSelector({ quizTitle, onSelect }: LevelSelectorProps) {
+export function LevelSelector({ quizTitle, totalQuestions, onSelect }: LevelSelectorProps) {
+  const levels = getLevels(totalQuestions);
   return (
     <motion.div
       initial={{ opacity: 0 }}
